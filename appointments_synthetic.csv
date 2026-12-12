@@ -1,0 +1,1001 @@
+record_id,person_id,appointment_type,booking_date,appointment_date,scheduled_time,attendance_outcome,cancellation_status
+R0244,P97841,general service,2025-07-23,2025-07-28,13:00,attended,not_cancelled
+R0655,P16006,General Service,2025-04-21,2025-05-19,09:00,rescheduled,rescheduled
+R0505,P83579,Vaccination,2025-06-17,2025-06-23,15:00,no_show,not_cancelled
+R0530,P37549,General Service,2026-01-10,2025-12-22,08:30,rescheduled,rescheduled
+R0931,P96951,ID Renewal,2025-05-10,2025-05-12,08:00,no_show,not_cancelled
+R0745,P65302,ID Renewal,2025-10-30,2025-11-03,11:00,rescheduled,rescheduled
+R0860,P18161,Business License,2025-06-10,2025-06-11,14:30,,not_cancelled
+R0423,P36365,Vaccination,2025-07-18,2025-07-22,15:00,attended,not_cancelled
+R0328,P51180,ID Renewal,2025-04-19,2025-04-28,15:00,no_show,not_cancelled
+R0857,P81482, General Service,2025-09-05,2025-10-15,14:00,no_show,not_cancelled
+R0563,P92719,GENERAL SERVICE,2025-09-01,2025-09-01,15:00,attended,not_cancelled
+R0312,P97410,General Service,2025-10-27,2025-10-27,15:30,no_show,not_cancelled
+R0886,P80702,Tax Consultation,2025-06-02,2025-06-03,08:30,no_show,not_cancelled
+R0686,P41830,vaccination,2025-07-17,2025-07-24,14:30,attended,not_cancelled
+R0640,P40982,Vaccination,2025-06-17,2025-06-17,14:30,attended,not_cancelled
+R0918,P11025,Business License,2025-07-10,2025-07-21,10:30,cancelled,cancelled
+R0392,P21003,ID Renewal,2025-05-09,2025-05-13,12:30,rescheduled,rescheduled
+R0176,P97841,ID Renewal,2025-08-18,2025-09-08,12:00,cancelled,cancelled
+R0157,P99016,General Service,2025-05-05,2025-06-18,13:00,attended,not_cancelled
+R0549,P20458,ID Renewal,2025-03-04,2025-03-05,15:30,attended,not_cancelled
+R0028,P86503,General Service,2025-09-13,2025-09-16,08:30,attended,not_cancelled
+R0762,P92960,Vaccination,2025-10-17,2025-10-27,10:30,attended,not_cancelled
+R0355,P94696,General Service,2025-02-04,2025-03-19,10:30,attended,not_cancelled
+R0577,P38010,General Service,2025-09-24,2031-09-29,08:00,attended,not_cancelled
+R0481,P11220,ID Renewal,2025-03-18,2025-04-22,08:30,no_show,not_cancelled
+R0790,P31174,Legal Aid,2025-04-26,2025-04-28,09:30,attended,not_cancelled
+R0824,P58351,Legal Aid,2025-03-13,2025-03-20,16:00,attended,not_cancelled
+R0495,P52504,General Service,2025-03-02,2025-03-04,13:30,attended,not_cancelled
+R0339,P12671,General Service,2025-11-15,2025-11-19,15:00,attended,not_cancelled
+R0015,P80545,Vaccination,2025-10-31,2025-12-10,11:00,attended,not_cancelled
+R0333,P71069,vaccination,2025-05-03,2025-06-09,13:00,attended,not_cancelled
+R0164,P24029,General Service ,2025-07-23,2025-07-28,11:30,attended,not_cancelled
+R0842,P88047,,2025-08-06,2025-09-08,12:00,no_show,not_cancelled
+R0320,P69929,General Service,2025-01-24,2025-02-24,14:30,no_show,not_cancelled
+R0159,P23833,General Service,2025-07-31,2025-08-07,14:30,attended,not_cancelled
+R0277,P74799,Business License,2025-07-25,2025-07-28,08:30,attended,not_cancelled
+R0045,P55508,Business License,2025-10-01,2025-10-08,10:00,attended,not_cancelled
+R0246,P12671,Business License,2025-03-03,2025-03-10,09:00,,not_cancelled
+R0299,P57447,ID Renewal,2025-10-14,2025-10-30,09:00,attended,
+R0222,P64377,ID Renewal,2025-11-13,2025-11-14,10:30,attended,not_cancelled
+R0039,P30676,Tax Consultation,2025-06-12,2025-06-13,03:00,cancelled,cancelled
+R0731,P73653,Legal Aid,2025-08-14,2025-08-21,08:00,no_show,not_cancelled
+R0454,P70589,ID Renewal,2025-04-13,2025-04-18,13:30,ATTENDED,not_cancelled
+R0660,P38221,General Service,2025-01-22,2025-02-03,11:00,attended,not_cancelled
+R0846,P54473,Vaccination,2025-12-04,2025-12-08,10:30,rescheduled,rescheduled
+R0106,P54942,ID Renewal,2025-02-27,2025-03-05,08:00,attended,not_cancelled
+R0367,P18834,General Service,2025-10-27,2025-11-03,09:00,attended,not_cancelled
+R0675,P83975,ID Renewal,2025-06-01,2025-06-09,13:00,attended,not_cancelled
+R0010,P63424,Business License,2025-07-28,2025-07-30,15:30,cancelled,cancelled
+R0261,P25906,,2025-02-08,2025-02-12,13:30,attended,not_cancelled
+R0877,P84593,General Service,2025-04-03,2025-04-18,09:00,attended,not_cancelled
+R0746,P42527,ID Renewal,2025-04-30,2025-05-19,13:30,attended,not_cancelled
+R0428,P36100,Business License,2025-10-07,2025-10-07,09:30,attended,not_cancelled
+R0510,P25129,ID Renewal,2025-02-01,2025-02-10,09:30,attended,not_cancelled
+R0627,P41285,General Service,2025-06-20,2025-06-27,15:30,,not_cancelled
+R0814,P86350,Tax Consultation,2025-02-24,2025-02-24,09:00,attended,not_cancelled
+R0231,P91351,General Service,2025-01-29,2025-02-04,11:30,rescheduled,rescheduled
+R0279,P46434,General Service,2025-11-03,2025-11-06,12:00,attended,not_cancelled
+R0813,P46265,Vaccination,2025-03-16,2025-03-20,12:00,attended,not_cancelled
+R0067,P97900,Legal Aid,2025-03-21,2025-03-17,12:00,no_show,not_cancelled
+R0623,P15383,ID Renewal,2025-11-02,2025-11-04,08:30,attended,not_cancelled
+R0872,P10464,Business License,2025-08-17,2025-09-16,10:00,attended,
+R0938,P44237,Vaccination,2025-03-24,2025-03-31,11:00,attended,not_cancelled
+R0598,P26361,ID Renewal,2025-07-03,2025-07-09,14:30,attended,not_cancelled
+R0463,P37535,Tax Consultation,2025-10-10,2025-11-24,11:30,attended,not_cancelled
+R0930,P81511,Vaccination,2025-05-16,2025-06-16,13:30,rescheduled,rescheduled
+R0464,P95180,Business License,2025-12-01,2025-12-08,10:00,attended,not_cancelled
+R0177,P83920,Tax Consultation,2025-01-10,2025-01-14,11:00,Attended,not_cancelled
+R0383,P93886,ID Renewal,2025-02-21,2025-02-21,10:00,attended,not_cancelled
+R0309,P71348,Tax Consultation,2025-12-10,2025-12-11,16:00,attended,not_cancelled
+R0663,P35825,Vaccination,2025-02-28,2025-04-08,14:30,no_show,not_cancelled
+R0341,P62772,Business License,2025-10-10,2025-10-17,12:00,attended,not_cancelled
+R0609,P21003,Vaccination,2025-07-26,2025-09-08,13:30,no_show,not_cancelled
+R0776,P29410,General Service,2025-07-15,2025-07-25,10:30,no_show,not_cancelled
+R0057,P69470,General Service,2025-06-13,2025-06-16,14:30,attended,not_cancelled
+R0638,P83060,General Service,2025-05-07,2025-05-07,09:30,attended,not_cancelled
+R0778,P25014,General Service,2025-05-15,2025-05-27,11:00,cancelled,cancelled
+R0351,P97062,General Service,2025-01-23,2025-02-07,08:30,no_show,not_cancelled
+R0431,P86556,General Service,2025-05-25,2025-06-06,12:00,attended,not_cancelled
+R0942,P82063,General Service,2025-02-23,2025-04-01,14:00,no_show,not_cancelled
+R0629,P64321,GENERAL SERVICE,2025-02-02,2025-02-24,09:30,attended,not_cancelled
+R0180,P96951,ID Renewal,2025-08-19,2025-08-25,15:30,attended,not_cancelled
+R0894,P84364,General Service,2025-07-03,2025-07-14,10:00,no_show,not_cancelled
+R0674,P62994,Tax Consultation,2025-09-20,2025-09-22,08:00,rescheduled,rescheduled
+R0953,P10726,General Service,2025-03-09,11/03/2025,16:00,rescheduled,rescheduled
+R0427,P51180,ID Renewal,2025-05-23,2025-05-13,10:30,attended,not_cancelled
+R0088,P31299,Business License,2025-05-26,2025-05-26,15:00,,not_cancelled
+R0490,P51180,General Service,2025-10-10,2025-11-17,08:00,no_show,not_cancelled
+R0137,P59689,GENERAL SERVICE,2025-02-26,2025-02-26,14:30,attended,not_cancelled
+R0514,P42411,General Service,2025-02-27,2025-03-03,12:30,,not_cancelled
+R0023,P80644,,2025-10-10,2025-10-15,08:00,no_show,not_cancelled
+R0881,P55508,General Service,2025-02-26,2025-03-13,13:00,attended,not_cancelled
+R0404,P91416,General Service,2025-09-24,2025-10-20,12:00,,not_cancelled
+R0784,P98259,ID Renewal,2025-04-05,2025-04-15,14:00,cancelled,cancelled
+R0258,P15817,Tax Consultation,2025-10-21,2025-10-21,11:00,attended,not_cancelled
+R0793,P46434,General Service,2025-12-05,2025-12-08,12:00,attended,not_cancelled
+R0477,P10074,Tax Consultation,2025-09-12,2025-09-24,10:30,attended,not_cancelled
+R0711,P97782,ID Renewal ,2025-08-07,2025-08-07,15:30,attended,not_cancelled
+R0738,P97841,General Service,2025-01-03,2025-01-20,11:30,attended,cancelled
+R0491,P52237,Business License,2025-09-06,2025-09-09,10:00,Attended ,not_cancelled
+R0462,P42914,General_Service,2025-10-17,2025-10-17,12:00,attended,not_cancelled
+R0647,P81582,General Service,2025-03-02,2025-03-03,10:30,attended,not_cancelled
+R0575,P12540,ID Renewal,2025-05-03,2025-06-04,15:00,attended,not_cancelled
+R0162,P33086,ID Renewal ,2025-10-14,2025-11-10,08:30,no_show,not_cancelled
+R0479,P97900,General Service,2025-01-03,2025-01-07,12:00,cancelled,cancelled
+R0271,P74799,Business License,2025-05-01,2025-05-07,09:30,cancelled,cancelled
+R0868,P23434,General Service,2025-09-09,2025-09-26,10:00,attended,not_cancelled
+R0168,P83792,Tax Consultation,2025-11-17,2025-12-01,99:99,attended,not_cancelled
+R0010,P63424,Business License,2025-07-28,2025-07-30,15:30,cancelled,cancelled
+R0178,P46930,Vaccination,2025-10-17,2025-10-23,14:00,attended,not_cancelled
+R0504,P99353,ID Renewal,2025-12-15,2025-12-22,15:00,attended,not_cancelled
+R0472,P70946,Tax Consultation,2025-08-15,2025-08-27,08:30,no_show,not_cancelled
+R0802,P71213,General Service,2025-03-24,2025-03-31,11:00,attended,not_cancelled
+R0869,P19880,General Service,2025-06-04,2025-06-09,13:30,attended,not_cancelled
+R0002,P85880,General Service,2025-10-16,2025-11-14,14:00,attended,not_cancelled
+R0692,P53540,Vaccination,2025-04-21,2025-04-21,13:30,attended,not_cancelled
+R0210,P80697,General Service,2025-10-23,2025-10-24,13:30,attended,not_cancelled
+R0560,P99687,Tax Consultation,2025-04-28,2025-05-05,09:30,no_show,not_cancelled
+R0758,P92397,ID Renewal,2025-03-11,2025-04-14,12:30,attended,not_cancelled
+R0853,P69598,General Service,2025-03-28,2025-05-12,09:00,attended,not_cancelled
+R0375,P65057,Tax Consultation,2025-10-11,2025-11-10,08:30,attended,not_cancelled
+R0867,P80468,General Service,2025-01-05,2025-01-08,13:30,attended,not_cancelled
+R0219,P86099,General Service,2025-08-07,2025-08-13,09:00,no_show,not_cancelled
+R0811,P57795,vaccination,2025-07-14,2025-07-28,09:00,no_show,not_cancelled
+R0182,P33086,General Service,2025-02-20,2025-02-21,08:00,attended,not_cancelled
+R0765,P45093,General Service,2025-10-12,2025-09-25,09:00,attended,not_cancelled
+R0832,P62565,General Service,2025-04-21,2025-04-28,15:30,no_show,not_cancelled
+R0093,P89415,id renewal,2025-10-30,2025-11-07,08:00,attended,not_cancelled
+R0884,P24993,ID Renewal,2025-03-04,2025-03-25,08:30,attended,not_cancelled
+R0315,P42742,Vaccination,2025-06-23,2025-06-23,13:30,attended,not_cancelled
+R0684,P51441,ID Renewal,2025-08-26,2025-09-05,09:30,attended,not_cancelled
+R0801,P67422,General Service,2025-03-07,2025-03-11,09:00,attended,not_cancelled
+R0096,P51180,General Service,2025-10-30,2025-10-30,13:00,attended ,not_cancelled
+R0098,P22899,General Service,2025-09-21,2025-09-26,14:00,attended,not_cancelled
+R0602,P17455,Tax Consultation,2025-03-06,2025-03-06,10:00,attended,not_cancelled
+R0607,P59192,General Service,2025-10-24,2025-10-29,13:30,attended,not_cancelled
+R0175,P86503,General Service,2025-02-14,2025-02-17,15:30,attended,not_cancelled
+R0702,P96673,General Service,2025-08-06,2025-08-11,16:00,rescheduled,rescheduled
+R0656,P81066,General Service,2024-12-26,2025-01-29,08:00,attended,not_cancelled
+R0094,P90676,General Service,2025-10-23,2025-10-27,14:30,attended,not_cancelled
+R0314,P70258,Vaccination,2025-08-06,2025-08-12,09:30,rescheduled,rescheduled
+R0273,P46265,ID Renewal,2025-02-13,2025-02-17,15:30,attended,not_cancelled
+R0749,P85456,Tax Consultation,2025-01-03,2025-02-03,14:30,attended ,not_cancelled
+R0352,P33416,General Service,2025-07-11,2025-07-21,14:00,no_show,not_cancelled
+R0941,P65724,Vaccination,2025-08-25,2025-08-25,10:00,attended,not_cancelled
+R0905,P24993,ID Renewal,2025-12-02,2025-12-10,13:30,attended,not_cancelled
+R0065,P63528,ID Renewal,2025-08-31,2025-09-11,15:00,attended,not_cancelled
+R0873,P69598,,2025-01-13,2025-01-16,10:00,attended,not_cancelled
+R0397,P54236,General Service,2025-08-31,2025-09-08,23:30,attended,not_cancelled
+R0167,P92960,Business License,2025-04-29,2025-05-05,14:00,attended,
+R0930,P81511,Vaccination,2025-05-16,2025-06-16,13:30,rescheduled,rescheduled
+R0576,P28726,Vaccination,2025-07-25,2025-07-25,10:30,attended,not_cancelled
+R0759,P71261,ID Renewal,2025-08-15,2025-09-15,11:00,attended,not_cancelled
+R0184,P22704,ID Renewal,2025-07-15,2025-07-23,09:00,attended,not_cancelled
+R0055,P96752,General Service,2025-11-03,2025-11-26,13:00,attended,not_cancelled
+R0199,P12671,ID Renewal,2025-04-02,2025-04-17,15:00,attended,not_cancelled
+R0513,P47930,Legal Aid,2025-09-09,2025-09-24,,attended,not_cancelled
+R0405,P19358,Vaccination,2025-06-18,2025-06-23,16:00,attended,not_cancelled
+R0833,P47388,General Service,2025-05-26,2025-05-26,15:30,attended,not_cancelled
+R0208,P15075,ID Renewal,2025-02-15,2025-02-27,11:30,attended,not_cancelled
+R0862,P96706,Business License,2025-11-22,2025-12-22,09:30,attended,not_cancelled
+R0700,P24371, ID Renewal,2025-06-10,2025-06-26,14:00,attended,not_cancelled
+R0782,P90173,General Service,2025-09-11,2025-09-15,14:30,attended,not_cancelled
+R0374,P91678,Business License,2025-03-03,2025-03-03,08:00,attended,not_cancelled
+R0262,P42092,General Service,2025-11-22,2025-12-01,15:30,no_show,not_cancelled
+R0101,P99016,Tax Consultation,2025-10-13,2025-10-13,12:30,no_show,not_cancelled
+R0605,P22899,General Service,2025-01-19,2025-01-22,16:00,attended,not_cancelled
+R0062,P25014,Business License,2025-06-07,2025-06-13,13:00,attended,not_cancelled
+R0346,P26683,General Service,2025-07-22,2025-07-22,12:00,attended,not_cancelled
+R0715,P88907,General Service,2024-12-16,2025-01-15,09:30,attended,not_cancelled
+R0340,P26483,Tax Consultation,2025-05-31,2025-06-05,,attended,not_cancelled
+R0789,P87236,ID Renewal,2025-07-09,2025-07-16,11:30,no_show,not_cancelled
+R0535,P70332,ID Renewal,2025-06-01,2025-06-05,15:00,no_show,not_cancelled
+R0365,P19016,,2025-04-30,2025-05-05,08:30,attended,not_cancelled
+R0669,,Tax Consultation,2025-07-12,2025-07-14,16:00,attended,not_cancelled
+R0859,P11934,Tax Consultation,2025-08-17,2025-08-18,13:30,attended,not_cancelled
+R0755,P67125,General Service,2025-02-22,2025-02-26,08:00,no_show,not_cancelled
+R0036,P82512,General Service,2025-04-11,2025-04-17,14:00,attended,cancelled
+R0014,P42411,General Service,2025-05-22,2025-06-04,08:30,attended,not_cancelled
+R0540,P48752,General Service,2025-03-20,2025-03-24,13:00,attended,not_cancelled
+R0313,P12552,General Service,2025-05-24,2025-06-06,12:00,no_show,not_cancelled
+R0282,P11934,Tax Consultation,2025-10-17,2025-10-27,15:30,cancelled,cancelled
+R0954,P88047,Tax Consultation,2025-02-22,2025-02-24,08:00,attended,not_cancelled
+R0354,P17492,ID Renewal,2025-10-27,2025-10-27,14:00,Attended,not_cancelled
+R0611,P67154,General Service,2025-05-28,2025-06-02,08:30,rescheduled,rescheduled
+R0438,P36100,General Service,2025-11-17,2025-12-08,11:30,attended,not_cancelled
+R0470,P64040,ID Renewal,2025-04-15,2025-04-21,09:00,attended,not_cancelled
+R0024,P53404,ID Renewal,2025-09-18,2025-09-23,12:00,attended,not_cancelled
+R0690,P48752,General Service,2025-01-22,2025-01-29,12:00,,not_cancelled
+R0018,P84364,General Service,2025-09-03,2025-09-03,16:00,attended,not_cancelled
+R0001,P59735,Tax Consultation,2025-04-25,2025-05-23,13:00,attended,not_cancelled
+R0440,P92960,General Service,2025-10-05,2025-10-06,15:00,attended,not_cancelled
+R0319,P67125,BUSINESS LICENSE,2025-08-08,2025-08-19,08:30,cancelled,cancelled
+R0679,P41029,General Service,2025-04-23,2025-04-23,15:30,attended,not_cancelled
+R0172,P34957,Tax Consultation,2025-03-26,2025-04-07,09:30,attended,not_cancelled
+R0158,P78146,ID Renewal,2025-10-19,2025-11-04,10:30,attended,not_cancelled
+R0957,P41571,Legal Aid,2025-01-25,2025-03-10,09:30,no_show,not_cancelled
+R0240,P81426,Tax Consultation,2025-04-06,2025-04-16,11:30,attended,not_cancelled
+R0410,P44600,ID Renewal,2025-02-28,2025-02-28,12:00,attended,not_cancelled
+R0399,P67654,General Service,2025-04-05,2025-04-11,12:00,attended,not_cancelled
+R0198,P31178,Business License,2025-10-15,2025-10-20,14:30,attended,not_cancelled
+R0148,P53540,Vaccination,2025-03-20,2025-04-21,10:00,attended,not_cancelled
+R0581,P26544,General Service,2025-10-05,2025-10-07,12:30,attended,not_cancelled
+R0830,P47930,Tax Consultation,2025-06-15,2025-06-16,14:00,no_show,not_cancelled
+R0372,P66959,Business License,2025-02-14,2025-02-18,11:00,,not_cancelled
+R0904,P85914,ID Renewal,2025-03-14,2025-04-08,14:30,attended,not_cancelled
+R0681,P74032,Tax Consultation,2025-10-23,2025-11-03,11:30,attended,cancelled
+R0134,P72021,Tax Consultation,2025-10-13,2025-10-20,12:00,attended,not_cancelled
+R0945,P97670,Business License,2025-10-17,2025-11-06,10:30,attended,not_cancelled
+R0500,P77000,General Service,2025-11-19,2025-11-20,16:00,rescheduled,rescheduled
+R0764,P27342,ID Renewal,2025-06-07,2025-06-17,12:00,attended,not_cancelled
+R0734,P92240,General Service,2025-12-02,2025-12-09,10:30,cancelled,cancelled
+R0617,P35825,General Service,2025-01-19,2025-01-21,09:30,attended,not_cancelled
+R0699,P81582,Vaccination,2025-10-06,2025-10-13,15:00,attended,not_cancelled
+R0573,P42411,Tax Consultation,2025-02-11,2025-03-05,15:30,attended,not_cancelled
+R0487,,ID Renewal,2025-04-10,2025-04-15,08:00,rescheduled,rescheduled
+R0728,P81482,ID Renewal,2025-11-11,2025-11-13,15:30,cancelled,cancelled
+R0652,P69177,ID Renewal,2025-05-28,2025-06-02,15:30,attended,not_cancelled
+R0317,P91959,Tax Consultation,2025-03-01,2025-03-04,10:00,no_show,not_cancelled
+R0856,P10074,Vaccination,2025-05-04,2025-05-30,12:00,,not_cancelled
+R0306,P65333,General Service,2025-07-28,2025-07-31,08:00,attended,not_cancelled
+R0421,P93227, ID Renewal,2025-07-05,2025-07-15,15:00,no_show,not_cancelled
+R0169,P61645,General Service,2025-09-28,2025-10-01,08:30,no_show,not_cancelled
+R0841,P80010,Tax Consultation,2025-05-12,2025-05-26,15:00,No-Show,not_cancelled
+R0883,P21114,General Service,2025-04-10,2025-04-14,15:00,no_show,not_cancelled
+R0685,P69829,ID Renewal,2025-08-30,2025-09-03,13:30,attended,not_cancelled
+R0315,P42742,Vaccination,2025-06-23,2025-06-23,13:30,attended,not_cancelled
+R0407,P42406,Vaccination,2025-06-12,2025-06-16,13:00,attended,not_cancelled
+R0197,P36071,Tax Consultation,2025-01-15,2025-01-17,13:00,,not_cancelled
+R0385,P35144,Business License,2024-12-31,2025-01-13,11:00,attended,not_cancelled
+R0095,P38657,Business License,2025-01-17,2025-01-28,14:00,attended,not_cancelled
+R0815,P44718,Tax Consultation,2025-03-14,2025-03-17,11:00,attended,not_cancelled
+R0187,P51467,,2025-06-15,2025-06-25,14:00,attended,not_cancelled
+R0508,P27154,ID Renewal,2025-10-28,2025-11-04,14:30,attended,not_cancelled
+R0110,P45992,General Service,2025-06-12,2025-07-14,15:00,attended,not_cancelled
+R0697,P59857,Business License,2025-08-18,2025-08-18,08:30,no_show,not_cancelled
+R0947,P54597,ID Renewal,2025-09-05,2025-10-13,09:30,attended,not_cancelled
+R0343,P51145,General Service,2025-09-28,2025-10-02,11:30,attended,not_cancelled
+R0819,P98039,Tax Consultation,2025-11-05,2025-11-11,14:30,attended,not_cancelled
+R0071,P50538,General Service,2025-06-26,2025-06-30,11:30,attended,not_cancelled
+R0704,P63883,Legal Aid,2025-11-22,2025-12-16,10:00,attended,not_cancelled
+R0817,P42662,ID Renewal,2025-07-18,2025-07-18,09:30,attended,not_cancelled
+R0591,P84593,Tax Consultation,2025-01-17,2025-02-19,10:00,attended,not_cancelled
+R0657,P41285,Business License,2025-03-22,2025-04-07,12:00,attended,not_cancelled
+R0635,P46463,General Service,2025-07-31,2025-08-11,08:30,,not_cancelled
+R0058,P88697,Tax Consultation,2025-02-21,2025-02-24,14:30,Rescheduled,rescheduled
+R0955,P40007,General Service,2025-08-26,2025-08-26,13:30,attended,not_cancelled
+R0144,P85525, General Service,2025-06-02,2025-06-09,08:00,attended,not_cancelled
+R0469,P54597,Vaccination,2025-09-06,2025-09-15,15:30,no_show,not_cancelled
+R0090,P59672,Legal Aid,2025-12-02,2025-12-04,13:00,no_show,not_cancelled
+R0688,P80292,ID Renewal,2025-10-13,2025-10-20,08:30,attended,not_cancelled
+R0913,P66498,General Service,2025-02-14,2025-03-27,08:00,no_show,not_cancelled
+R0153,P46048,General Service,2025-09-24,2025-10-03,10:00,attended,not_cancelled
+R0347,P51347,Vaccination,2025-11-28,2025-12-05,11:00,no_show,not_cancelled
+R0413,P83000,General Service,2025-05-09,2025-06-13,13:30,no_show,not_cancelled
+R0896,P93507,Vaccination,2025-08-09,2025-08-12,11:30,attended,not_cancelled
+R0716,P27146,General Service,2025-07-15,2025-08-21,09:00,attended,not_cancelled
+R0840,P52487,ID Renewal,2025-05-08,2025-05-09,14:00,attended,not_cancelled
+R0550,P71348,Vaccination,2025-06-09,2025-06-23,09:30,attended,not_cancelled
+R0435,P31319,General Service,2025-06-02,2025-05-19,08:30,attended,not_cancelled
+R0616,P55830,Tax Consultation,2025-07-02,2025-08-01,15:30,no_show,not_cancelled
+R0097,P54118,Vaccination,2025-03-16,2025-03-17,09:00,attended,not_cancelled
+R0342,P62994,General Service,2025-11-02,2025-11-07,08:30,attended,not_cancelled
+R0559,P84847,General Service,2025-09-12,2025-09-26,09:30,cancelled,cancelled
+R0827,P64496,Vaccination ,2025-12-02,2025-12-15,09:30,attended,not_cancelled
+R0545,P98555,General Service,2025-09-11,2025-09-15,14:00,cancelled,cancelled
+R0628,P10282,General Service,2025-11-16,2025-11-27,09:00,attended,not_cancelled
+R0092,P66333,Vaccination,2025-06-05,09/06/2025,09:30,cancelled,cancelled
+R0586,P54020,General Service,2025-02-15,2025-03-06,12:30,CANCELLED,cancelled
+R0163,P15383,ID Renewal,2025-06-03,2025-06-10,08:00,attended,not_cancelled
+R0006,P43065,General Service,2025-03-04,2025-03-10,11:00,attended,not_cancelled
+R0705,P47930,General Service,2025-08-10,2025-08-11,14:30,rescheduled,rescheduled
+R0933,P87992,Vaccination,2025-07-25,2025-07-28,14:30,attended,not_cancelled
+R0825,P86622,ID Renewal,2025-12-09,2025-12-16,15:00,attended,not_cancelled
+R0070,P61856,General Service,2025-08-09,2025-08-29,13:30,rescheduled,rescheduled
+R0480,P30861,Vaccination,2025-11-18,2025-12-09,15:30,attended,not_cancelled
+R0332,P36158,ID Renewal,2025-05-19,2025-05-26,,attended,not_cancelled
+R0457,P39389,ID Renewal,2024-12-26,2025-01-28,12:00,attended,not_cancelled
+R0416,P49529,Tax Consultation,2025-07-31,2025-08-04,14:30,no_show,not_cancelled
+R0804,P17665,ID Renewal,2025-01-02,2025-01-16,14:00,,not_cancelled
+R0587,P40982,VACCINATION,2025-11-10,2025-11-13,11:00,attended,not_cancelled
+R0537,P62296,General Service,2025-04-25,2025-04-07,15:00,cancelled,cancelled
+R0105,P71348,General Service,2025-07-02,2025-07-14,13:30,no_show,not_cancelled
+R0835,P19508,Vaccination,2025-01-14,2025-01-17,14:00,attended,not_cancelled
+R0485,P29973,Tax Consultation,2025-01-12,2025-02-19,15:30,,not_cancelled
+R0927,P73788,Vaccination,2025-09-17,2025-09-18,09:30,attended,not_cancelled
+R0085,P62386,Tax Consultation,2025-04-23,2025-05-05,11:30,attended,not_cancelled
+R0382,P92960,General Service,2025-02-25,2025-02-26,11:00,attended,not_cancelled
+R0415,P23473,General Service,2025-08-26,2025-09-08,12:30,cancelled,cancelled
+R0349,P37460,Vaccination,2025-01-17,2025-01-20,15:00,no_show,not_cancelled
+R0488,P61049,ID Renewal,2025-07-22,2025-08-05,08:30,attended,not_cancelled
+R0281,P84341,Tax Consultation,2025-10-15,2025-11-03,09:30,attended,not_cancelled
+R0223,P46930,Tax Consultation,2025-02-23,2025-02-26,10:00,attended,not_cancelled
+R0061,P16057,ID Renewal,2025-02-27,2025-03-05,12:00,ATTENDED,not_cancelled
+R0631,P88907,ID Renewal,2025-09-03,2025-09-26,15:00,attended,not_cancelled
+R0005,P92960,General Service,2025-08-30,2025-09-05,16:00,attended,not_cancelled
+R0205,P43386,Business License,2025-10-11,2025-10-20,16:00,attended,not_cancelled
+R0215,P10221,Tax Consultation,2025-07-11,2025-07-28,,attended,not_cancelled
+R0677,P73654,General Service,2025-07-28,2025-07-28,09:30,cancelled,cancelled
+R0072,P72216,ID Renewal,2025-05-05,2025-05-06,09:30,attended,not_cancelled
+R0836,P62581,Tax Consultation,2025-05-26,2025-05-30,11:00,attended,not_cancelled
+R0269,P55309,General Service ,2025-02-07,2025-02-24,13:00,attended,not_cancelled
+R0088,P31299,Business License,2025-05-26,2025-05-26,15:00,,not_cancelled
+R0558,P84177,ID Renewal,2025-11-12,2025-11-17,15:00,cancelled,cancelled
+R0318,P85470,General Service,2025-06-29,2025-07-08,08:00,attended,not_cancelled
+R0020,P42271,General Service,2025-10-01,2025-10-14,,attended,not_cancelled
+R0059,P91560,General Service,2025-09-05,2025-10-20,13:00,attended,not_cancelled
+R0525,P54057,General Service,2025-03-02,2025-03-04,10:30,attended,not_cancelled
+R0949,P42742,Business License,2024-12-29,2025-01-09,13:30,attended,not_cancelled
+R0725,P15695,Business License,2025-06-22,2025-07-04,11:00,attended,not_cancelled
+R0956,P86556,GENERAL SERVICE,2025-05-25,2025-05-26,09:00,attended,not_cancelled
+R0593,,ID Renewal,2025-05-25,2025-06-03,15:30,cancelled,cancelled
+R0483,P25129,General Service ,2025-01-17,2025-01-24,09:00,attended,not_cancelled
+R0474,P38785,ID Renewal,2025-09-26,2025-09-29,10:00,attended,not_cancelled
+R0257,P99687,General Service,2025-06-25,2025-07-07,10:30,attended,not_cancelled
+R0917,P96706,General Service,2025-07-23,2025-07-30,08:30,attended,not_cancelled
+R0439,P95909,Tax Consultation,2025-06-03,2025-07-08,15:00,attended,not_cancelled
+R0414,P88104,ID Renewal,2025-01-06,2025-01-13,08:00,attended,not_cancelled
+R0054,P93227,General Service,2025-09-12,2025-09-15,15:00,cancelled,cancelled
+R0042,P52237,General Service,2025-06-04,2025-07-14,09:00,no_show,not_cancelled
+R0687,P93579,General Service,2025-02-14,2025-02-19,15:30,attended,not_cancelled
+R0943,P95426,Business License,2025-06-09,2025-06-09,12:30,attended,not_cancelled
+R0855,P27477,General Service,2025-03-07,2025-03-10,10:30,attended,not_cancelled
+R0830,P47930,Tax Consultation,2025-06-15,2025-06-16,14:00,no_show,not_cancelled
+R0515,P26828,ID Renewal,2025-10-02,2025-10-13,11:00,attended,not_cancelled
+R0790,P31174,Legal Aid,2025-04-26,2025-04-28,09:30,attended,not_cancelled
+R0626,P44600,ID Renewal,1999-10-24,2025-11-03,08:00,attended,not_cancelled
+R0256,P13804,General Service,2025-06-08,2025-07-08,11:30,no_show,not_cancelled
+R0754,P40784,General Service,2025-04-28,2025-04-28,12:00,attended,not_cancelled
+R0357,P18907,General Service,2025-02-20,2025-02-26,12:30,attended,not_cancelled
+R0434,P18675,General Service,2025-04-07,2025-04-07,08:30,attended,not_cancelled
+R0548,P62581,ID Renewal,2025-01-13,13/01/2025,10:30,attended,not_cancelled
+R0772,P96163,Tax Consultation,2025-01-07,2025-01-22,10:00,attended,not_cancelled
+R0003,P82063,General Service,2025-05-23,2025-05-29,12:00,attended,not_cancelled
+R0639,P17944,Tax Consultation,2025-04-06,2025-04-07,11:00,attended,not_cancelled
+R0307,P51588,General Service,2025-07-17,2025-07-17,12:00,attended,not_cancelled
+R0871,P15014, General Service,2025-06-15,2025-06-24,08:30,no_show,not_cancelled
+R0895,P76540,ID Renewal,2025-12-02,2025-12-03,12:30,CANCELLED,cancelled
+R0473,P31579,General Service,2025-04-14,2025-04-14,12:30,attended,not_cancelled
+R0425,P83579,ID RENEWAL,2025-07-02,2025-07-09,08:30,attended,not_cancelled
+R0661,P67199,ID Renewal,2025-01-16,2025-01-27,15:00,attended,not_cancelled
+R0766,P37742,General Service,2025-04-12,2025-04-16,13:00,attended,not_cancelled
+R0211,P19862,General Service,2025-11-26,2025-12-19,09:30,attended,not_cancelled
+R0644,P93227,General Service,2025-11-26,2025-12-01,14:30,attended,not_cancelled
+R0253,P63269,Vaccination,2025-07-22,2025-08-04,15:30,cancelled,cancelled
+R0031,P10282,General Service,2025-11-16,2025-11-18,09:00,attended,not_cancelled
+R0743,P51347,ID Renewal,2025-10-17,2025-10-20,08:30,attended,not_cancelled
+R0291,P98696,General Service,2025-09-02,2025-09-05,10:00,attended,not_cancelled
+R0536,P47930,Business License,2025-05-12,2031-05-19,10:30,attended,not_cancelled
+R0923,P46517,General Service,2025-08-31,2025-09-08,08:30,no_show,not_cancelled
+R0726,P91678,General Service,2025-03-18,2025-03-18,12:00,attended,not_cancelled
+R0207,P81200,General Service,2025-10-24,2025-10-27,09:30,attended,not_cancelled
+R0073,P10772,General Service,2025-08-18,2025-09-01,15:00,attended,not_cancelled
+R0937,P73699,General Service,2025-07-31,2025-08-08,16:00,attended,not_cancelled
+R0475,P17592,Tax_Consultation,2025-02-12,2025-03-17,14:00,attended,not_cancelled
+R0304,P15695,Tax Consultation,2025-07-20,2025-07-21,16:00,no_show,not_cancelled
+R0802,P71213,General Service,2025-03-24,2025-03-31,11:00,attended,not_cancelled
+R0107,P50857,Vaccination,2025-04-11,2025-04-25,12:30,attended,not_cancelled
+R0087,P40784,ID Renewal,2025-05-13,2025-05-14,08:30,attended,not_cancelled
+R0395,P38010,Vaccination,2025-02-15,2025-02-17,15:30,attended,not_cancelled
+R0424,P97012,ID Renewal,2025-06-15,2025-06-20,10:30,no_show,not_cancelled
+R0719,P99166,General Service,2025-06-07,2025-06-09,14:00,rescheduled,rescheduled
+R0619,P98555,Tax Consultation,2025-09-06,2025-09-15,16:00,attended,not_cancelled
+R0914,P19862,General Service,2025-03-04,2025-03-18,16:00,attended,not_cancelled
+R0911,P15482,Business License,2025-06-05,2025-06-05,15:00,attended,not_cancelled
+R0449,P16658,Tax Consultation,2025-08-19,2025-09-22,09:00,no_show,not_cancelled
+R0330,P49363,General Service,2025-10-13,2025-10-16,14:30,attended,not_cancelled
+R0651,P21003,General Service,2025-09-30,2025-10-02,14:30,attended,not_cancelled
+R0649,P95181,General Service,2025-10-18,2025-10-27,11:30,,cancelled
+R0245,P44760,Business License,2025-08-24,2025-08-25,15:00,attended,not_cancelled
+R0190,P83519,General Service,2025-08-14,2025-08-18,12:30,no_show,not_cancelled
+R0229,P52237,Business License,2025-06-30,2025-08-06,14:30,attended,cancelled
+R0556,P42493,General Service,2025-08-14,2025-09-22,11:30,attended,not_cancelled
+R0466,P61049,General Service,2025-07-31,2025-08-05,14:30,attended,not_cancelled
+R0662,P49363,ID Renewal,2025-04-21,2025-04-21,12:30,attended,not_cancelled
+R0403,P63424,General Service,2025-02-05,2025-02-05,11:00,attended,not_cancelled
+R0115,P42406,General Service,2025-11-03,2025-11-05,10:00,attended,not_cancelled
+R0232,P89818,General Service,2025-03-10,2025-03-10,08:00,attended,not_cancelled
+R0880,P47353,Tax Consultation,2025-02-03,2025-02-26,14:30,attended,not_cancelled
+R0569,P24592,Business License,2025-03-27,2025-04-10,13:30,attended,not_cancelled
+R0280,P32810,General Service,2025-08-05,2025-08-28,08:00,attended,not_cancelled
+R0191,P65933,Tax Consultation,2025-08-10,2025-08-11,14:00,cancelled,cancelled
+R0202,P80702,General Service,2025-03-03,2025-03-07,11:30,attended,not_cancelled
+R0373,P27154,General Service,2025-11-18,2025-11-21,16:00,attended,not_cancelled
+R0255,P19305,ID Renewal,2025-07-17,2025-07-23,12:00,attended,not_cancelled
+R0610,P20500,Business License,2025-09-20,2025-09-26,11:30,attended,not_cancelled
+R0196,P50768,General Service,2025-09-23,2025-09-29,15:30,no_show,not_cancelled
+R0126,P48752,General Service,2025-06-22,2025-06-25,15:30,attended,not_cancelled
+R0260,P25906,General Service,2025-06-19,2025-06-20,08:30,cancelled,cancelled
+R0274,P44970,ID Renewal,2025-03-28,2025-04-10,13:30,attended,not_cancelled
+R0360,P82512,ID Renewal,2025-04-05,2025-04-07,09:00,attended,not_cancelled
+R0146,P80282,General Service,2025-08-25,2025-08-26,13:30,attended,not_cancelled
+R0822,P55745,General Service,2025-11-25,2025-11-28,13:00,cancelled ,cancelled
+R0143,P28289,Vaccination,2025-04-08,2025-04-10,10:00,attended,not_cancelled
+R0288,P30926,Vaccination,2025-09-12,2025-09-22,14:00,no_show,not_cancelled
+R0650,P34931,Business License,2025-03-29,2025-04-02,08:30,attended,not_cancelled
+R0114,P80855,Business License,2025-02-11,2025-02-17,12:00,attended,not_cancelled
+R0048,P83563,General Service,2025-02-13,2025-02-21,11:00,attended,not_cancelled
+R0592,P97747,Legal Aid,2025-11-23,2025-12-01,12:00,attended,not_cancelled
+R0150,P15695,ID Renewal,2025-05-03,2025-05-16,08:00,Attended,not_cancelled
+R0193,P23473,Tax Consultation,2025-10-19,2025-10-21,14:00,attended,not_cancelled
+R0242,P15276,ID Renewal,2025-01-28,2025-01-28,,attended,not_cancelled
+R0288,P30926,Vaccination,2025-09-12,2025-09-22,14:00,no_show,not_cancelled
+R0446,P51467,ID Renewal,2025-06-13,2025-07-21,09:00,attended,not_cancelled
+R0770,P49240,General Service,2025-04-09,2031-04-23,15:00,attended,not_cancelled
+R0052,P42018,General Service,2025-09-24,2025-10-02,09:30,attended,not_cancelled
+R0769,P70589, General Service,2025-09-14,2025-10-15,15:00,attended,not_cancelled
+R0235,P44671,General Service,2025-11-29,2025-12-17,09:30,attended,not_cancelled
+R0721,P46463,ID Renewal,2025-08-28,2025-09-01,14:30,canceled,cancelled
+R0737,P60140,General Service,2025-04-27,2025-04-30,08:30,,not_cancelled
+R0012,P92149,ID Renewal,2025-05-29,2025-06-09,14:30,attended,not_cancelled
+R0583,P64987,ID Renewal,2025-08-19,2025-08-25,10:30,,not_cancelled
+R0263,P50306,Tax Consultation,2025-07-16,2025-07-18,12:30,attended,not_cancelled
+R0218,P81582,General Service,2025-02-18,2025-02-24,13:30,attended,not_cancelled
+R0166,P22240,ID Renewal,2025-01-19,2025-01-29,11:30,no_show,not_cancelled
+R0448,P21003,General Service,2025-06-23,2025-06-23,16:00,attended,not_cancelled
+R0160,P39444,ID Renewal,2025-08-31,2025-09-01,08:30,attended,not_cancelled
+R0311,P88193,Business License,2025-10-11,2025-10-13,15:30,attended,not_cancelled
+R0709,P96752,General Service,2025-03-05,2025-03-07,13:30,attended,not_cancelled
+R0727,P18392,Business License,2025-05-13,2025-05-26,11:30,attended,not_cancelled
+R0847,P93810,Vaccination,2025-07-07,2025-07-11,10:30,attended,not_cancelled
+R0898,P81482,Tax Consultation,2025-05-23,2025-05-23,10:00,attended,not_cancelled
+R0377,P80678,Tax Consultation,2025-06-20,2025-07-04,09:30,,not_cancelled
+R0049,P25906,General Service,2025-03-12,2025-04-21,09:00,attended,not_cancelled
+R0078,P48427,ID Renewal,2025-07-18,2025-07-23,14:30,attended,
+R0310,P32810,ID Renewal,2025-09-17,2031-09-17,11:00,attended,not_cancelled
+R0278,P57795,Tax Consultation ,2025-03-31,2025-04-01,11:00,attended,not_cancelled
+R0915,P49117,Tax Consultation,2025-02-02,2025-02-05,08:30,attended,not_cancelled
+R0623,P15383,ID Renewal,2025-11-02,2025-11-04,08:30,attended,not_cancelled
+R0723,P56438,General Service,2025-03-10,2025-04-21,10:00,attended,not_cancelled
+R0471,P24029,Vaccination,2025-08-06,2025-08-12,,attended,not_cancelled
+R0213,P17331,Vaccination,2025-11-17,2025-11-24,99:99,no_show,not_cancelled
+R0936,P42087,business license,2025-12-21,2025-12-22,14:30,attended,not_cancelled
+R0940,P57739,General Service,2025-01-07,2025-01-13,,attended,not_cancelled
+R0783,P56566,General Service,2025-05-15,2025-05-15,11:00,attended,not_cancelled
+R0370,P89131,Tax Consultation,2025-03-10,2025-03-31,14:30,cancelled,cancelled
+R0259,P44795,ID Renewal,2025-05-04,2025-05-05,11:30,cancelled,cancelled
+R0451,P40735,Tax Consultation,2025-09-07,2025-09-12,14:00,attended,not_cancelled
+R0805,P88193,ID Renewal,2025-06-01,2025-06-11,15:00,attended,not_cancelled
+R0044,P15695,General Service,2025-05-27,2025-06-09,14:30,rescheduled,rescheduled
+R0139,P54118,ID Renewal,2025-04-07,2025-04-07,14:30,attended,not_cancelled
+R0380,P39444,ID Renewal,2025-05-01,2025-05-27,14:00,attended,not_cancelled
+R0539,P97900,Tax Consultation,2025-04-27,2031-05-14,15:00,cancelled,cancelled
+R0068,P15383,Tax Consultation,2025-09-14,2025-09-19,13:30,cancelled,cancelled
+R0206,P70946,ID Renewal,2025-01-04,2031-01-21,11:30,attended,not_cancelled
+R0845,P30866,ID Renewal,2025-04-08,2025-04-08,10:30,cancelled,cancelled
+R0194,P16590,General Service,2025-09-19,2025-10-20,11:30,attended,not_cancelled
+R0271,P74799,Business License,2025-05-01,2025-05-07,09:30,cancelled,cancelled
+R0417,P67654,ID Renewal,2025-11-14,2025-11-24,11:30,attended,not_cancelled
+R0064,P23833,General Service,2025-09-23,2025-11-07,09:00,no_show,not_cancelled
+R0900,P44671,Vaccination,2025-01-28,2025-02-03,12:00,no_show,not_cancelled
+R0140,P44179,Legal Aid,2025-01-20,2025-01-27,08:00,attended,not_cancelled
+R0018,P84364,General Service,2025-09-03,2025-09-03,16:00,attended,not_cancelled
+R0127,P85574,General Service,2025-10-31,2025-11-05,13:00,attended,not_cancelled
+R0875,P25118,ID Renewal,2025-05-19,2025-05-20,11:30,attended,not_cancelled
+R0396,P97410,Business License,2025-10-15,2025-10-27,12:00,attended,not_cancelled
+R0324,P93810,ID Renewal,2025-02-27,2025-02-27,14:00,ATTENDED,not_cancelled
+R0486,P59192,General Service,2025-06-04,2025-07-07,10:00,attended,not_cancelled
+R0013,P97841,Business License,2025-12-05,2025-12-10,09:00,attended,not_cancelled
+R0155,P51588,General Service,2025-11-09,2025-11-17,08:00,no_show,not_cancelled
+R0666,P38016,Tax Consultation,2025-02-03,2025-03-13,11:00,attended,not_cancelled
+R0455,P17492,General Service,2025-06-02,2025-06-02,08:00,attended,not_cancelled
+R0512,P89415,ID Renewal,2025-06-02,2025-06-09,12:30,,not_cancelled
+R0834,P17592,Tax Consultation,2025-04-20,2025-04-23,11:30,no_show,not_cancelled
+R0406,P31178,General Service,2025-03-30,2025-04-01,13:00,attended,not_cancelled
+R0595,P66498,Business License,2025-08-03,2025-08-07,10:30,attended,cancelled
+R0257,P99687,General Service,2025-06-25,2025-07-07,10:30,attended,not_cancelled
+R0848,P83792,General Service,2025-03-05,2025-03-18,15:30,attended,not_cancelled
+R0582,P77839,Tax Consultation,2025-06-16,2025-06-17,10:00,attended,not_cancelled
+R0387,P93320,LEGAL AID,2025-10-21,2025-11-03,11:00,attended,not_cancelled
+R0011,P86350,Tax Consultation,2025-02-13,2025-02-18,11:30,rescheduled,rescheduled
+R0757,P18907,Business License,2025-04-11,2025-04-14,11:00,attended,not_cancelled
+R0019,P49117,Legal Aid,2025-07-28,2025-08-04,13:00,no_show,not_cancelled
+R0184,P22704,ID Renewal,2025-07-15,2025-07-23,09:00,attended,not_cancelled
+R0128,P13365,Tax Consultation,2025-06-17,2025-06-24,09:30,attended,not_cancelled
+R0376,P89131,General Service,2025-12-16,2025-12-19,14:30,attended,not_cancelled
+R0547,P88907,General Service,2025-02-06,2025-02-11,08:30,attended,not_cancelled
+R0742,P85914,Vaccination,2025-03-09,2025-03-12,08:30,attended,not_cancelled
+R0517,P55870,General Service,2025-11-28,2025-12-01,14:30,attended,not_cancelled
+R0680,P69470,Vaccination,2025-03-14,2025-03-24,15:30,no_show,not_cancelled
+R0798,P67080,General Service,2025-06-10,2025-06-23,10:00,attended ,not_cancelled
+R0829,P44814,Tax Consultation,2025-05-12,2025-05-19,09:30,no_show,not_cancelled
+R0083,P36772,Legal Aid,2025-09-21,2025-09-22,16:00,canceled,cancelled
+R0511,P36158,General Service,2025-10-30,2025-10-30,08:00,attended,not_cancelled
+R0149,P39831,General Service,2025-07-10,2025-08-22,08:30,attended,not_cancelled
+R0960,P28131,Vaccination,2025-11-07,2025-11-17,08:00,attended,not_cancelled
+R0474,P38785,ID Renewal,2025-09-26,2025-09-29,10:00,attended,not_cancelled
+R0689,P77391,General Service,2024-12-11,2025-01-22,09:00,no_show,not_cancelled
+R0868,P23434,General Service,2025-09-09,2025-09-26,10:00,attended,not_cancelled
+R0494,P41850,ID Renewal,2025-06-12,2025-06-16,08:30,no_show,not_cancelled
+R0561,P41029,ID_Renewal,2025-10-25,2025-11-03,15:30,cancelled,cancelled
+R0630,P71261,Vaccination,2025-12-02,2025-12-05,12:30,attended,not_cancelled
+R0683,P88907,Legal Aid,2025-10-05,2025-11-04,15:30,no_show,not_cancelled
+R0527,P31174,Legal Aid,2025-07-07,2025-07-21,11:30,attended,not_cancelled
+R0186,P45614,General Service,2025-05-07,2025-05-14,11:30,attended,cancelled
+R0108,P92960,General Service,2025-02-10,2025-02-19,13:00,attended,not_cancelled
+R0959,P21395,Business License,2025-06-03,2025-06-16,15:00,no_show,not_cancelled
+R0908,P56438,General Service,2025-10-30,2025-11-10,13:00,attended,not_cancelled
+R0336,P59672,ID Renewal,2025-04-18,2025-04-18,12:00,attended,not_cancelled
+R0033,P41571,General Service,2025-03-11,2025-03-21,11:30,attended ,not_cancelled
+R0013,P97841,Business License,2025-12-05,2025-12-10,09:00,attended,not_cancelled
+R0588,P42406,General Service,2025-09-25,2025-09-25,14:00,attended,not_cancelled
+R0393,P19880,Tax Consultation,2025-09-06,2025-09-08,13:00,attended,not_cancelled
+R0555,P85525,ID Renewal,2025-01-21,2025-02-20,12:30,no_show,not_cancelled
+R0468,P97062,ID Renewal,2025-07-07,2025-07-08,09:00,attended,not_cancelled
+R0786,P50306,Tax Consultation,2025-03-26,2025-03-31,10:30,attended ,not_cancelled
+R0849,P40161,ID Renewal,2025-05-06,2025-05-07,08:30,attended,not_cancelled
+R0400,P41571,General Service,2025-07-04,2025-07-15,13:30,attended,not_cancelled
+R0523,P62383,General Service,2025-04-09,2025-05-19,08:30,Attended,not_cancelled
+R0659,P36071,ID Renewal,2025-11-11,2025-11-17,12:00,attended,not_cancelled
+R0411,P71261,General Service,2025-03-13,14/03/2025,16:00,no_show,not_cancelled
+R0022,P18993,General Service,2025-05-15,2025-05-22,10:00,attended,not_cancelled
+R0021,P35144,General Service,2025-07-21,2025-09-01,14:30,cancelled,cancelled
+R0133,P34890,TAX CONSULTATION,2025-05-21,2025-05-28,12:30,attended,not_cancelled
+R0338,P52840,Vaccination,2025-12-05,2025-12-12,08:30,attended,not_cancelled
+R0641,P30379,Vaccination,2025-06-06,2025-06-12,,attended,not_cancelled
+R0664,P42271,Tax Consultation,2025-07-26,2025-07-28,13:30,attended,not_cancelled
+R0763,P37535,General Service,2025-04-29,2025-05-05,08:30,attended,not_cancelled
+R0227,P80282,Business License,2025-07-01,2025-08-11,13:30,no_show,not_cancelled
+R0821,P71213,General Service,2025-10-03,2025-10-06,12:00,attended,not_cancelled
+R0459,P18981,general service,2025-04-25,2025-05-05,14:00,attended,not_cancelled
+R0316,P89276,Vaccination,2025-03-05,2025-03-05,14:00,attended,not_cancelled
+R0741,P39871,Tax Consultation,2025-10-15,2025-10-29,09:30,rescheduled,rescheduled
+R0348,P42411,General Service,2025-12-18,2025-12-22,14:30,attended,not_cancelled
+R0564,P87128,Vaccination,2025-02-14,2025-02-19,14:30,attended,not_cancelled
+R0498,P95181,General Service,2025-02-27,2025-02-27,16:00,,not_cancelled
+R0542,P64921,vaccination,2025-06-21,2025-06-25,12:30,attended,not_cancelled
+R0056,P81511,ID Renewal,2025-12-05,2025-12-08,11:00,attended,not_cancelled
+R0794,P85880,Vaccination,2025-02-13,2025-02-27,10:30,no_show,not_cancelled
+R0409,P13617,Vaccination,2025-04-22,2025-04-23,10:30,no_show,not_cancelled
+R0773,P35485,ID Renewal,2025-01-29,2025-02-07,14:00,NO_SHOW,not_cancelled
+R0453,P70068,ID Renewal,2025-11-12,2025-12-08,08:00,no_show ,not_cancelled
+R0401,P88697,ID Renewal,2025-10-13,2025-10-17,14:30,Attended ,not_cancelled
+R0546,P62350,ID Renewal,2025-01-27,2025-02-03,13:00,no_show ,not_cancelled
+R0614,P80697,Tax Consultation,2025-10-26,2025-11-04,09:30,attended,not_cancelled
+R0268,P37460,Tax Consultation,2025-06-04,2025-06-05,08:00,attended,not_cancelled
+R0696,P26683,ID Renewal,2025-01-14,2025-01-21,15:00,attended,cancelled
+R0946,P38657,Tax Consultation,2025-02-16,2025-02-19,09:30,rescheduled,rescheduled
+R0935,P23473,General Service,1999-07-05,2025-07-21,08:30,attended,not_cancelled
+R0874,P33086,General Service,2025-08-16,2025-08-18,15:30,attended,not_cancelled
+R0791,P22097,Tax Consultation,2025-06-13,2025-06-20,11:00,attended ,not_cancelled
+R0275,P62581,General Service,2025-10-14,2025-10-21,08:30,attended,not_cancelled
+R0892,P16582,Legal Aid,2025-04-01,2025-04-07,12:00,attended,not_cancelled
+R0030,P86019,General Service,2025-11-22,2025-12-04,09:00,attended,not_cancelled
+R0580,P80284,ID Renewal,2025-09-05,2025-09-10,13:30,attended,not_cancelled
+R0422,P98259,Vaccination,2025-02-01,2025-02-11,15:30,Attended ,not_cancelled
+R0653,P54020,ID Renewal,2025-03-10,2025-03-21,08:00,attended,not_cancelled
+R0703,P41285,Vaccination,2025-08-23,2025-08-25,12:30,no_show,not_cancelled
+R0132,P31465,General Service,2025-08-26,2025-08-29,99:99,attended,not_cancelled
+R0408,P73699,ID Renewal,2025-10-27,2025-11-03,16:00,attended,not_cancelled
+R0797,P96951,General Service,2025-03-14,2025-03-17,13:30,attended,not_cancelled
+R0117,P96673, General Service,2025-05-29,2025-06-09,15:00,cancelled,cancelled
+R0694,P97538,Tax Consultation,2025-06-16,2025-06-30,12:30,no_show,not_cancelled
+R0476,P80644,ID Renewal,2025-11-27,2025-12-04,10:30,attended,not_cancelled
+R0713,P98555,Vaccination,2025-08-17,2025-08-04,14:00,attended,not_cancelled
+R0826,P15209,ID Renewal,2025-03-02,2025-03-03,14:30,no_show,not_cancelled
+R0436,P58393,General_Service,2025-11-17,2025-12-01,08:30,attended,not_cancelled
+R0254,P27361,General Service,2025-03-31,2025-05-13,08:00,attended,not_cancelled
+R0921,P98696,General Service,2025-01-17,2025-01-29,08:30,attended,not_cancelled
+R0458,P97670,ID Renewal,2025-02-10,2025-02-10,14:00,attended,not_cancelled
+R0430,P76768,ID Renewal,2025-04-02,2025-04-14,10:30,,not_cancelled
+R0678,P60019,ID Renewal,2025-06-05,2025-07-09,14:00,no_show,not_cancelled
+R0926,P62581,Vaccination,2025-01-10,2025-02-13,10:00,attended,not_cancelled
+R0225,P91070,ID Renewal,2025-08-23,2025-09-23,11:00,attended,not_cancelled
+R0718,P33819,General Service,2025-05-16,2025-05-16,09:00,attended,not_cancelled
+R0642,P89516,Vaccination,2025-06-03,2025-06-13,13:30,attended,not_cancelled
+R0493,P60328,Tax Consultation,2025-06-28,2025-06-30,14:00,Attended,not_cancelled
+R0557,P91070,General Service,2025-09-03,2025-09-17,10:30,attended,not_cancelled
+R0366,P15383,General Service,2025-02-23,2025-02-27,16:00,attended,not_cancelled
+R0402,P77033,General Service,2025-11-24,2025-11-24,16:00,attended,not_cancelled
+R0502,P37535,ID Renewal,2025-03-03,2025-03-03,14:00,cancelled,cancelled
+R0600,P35144,Tax Consultation,2025-06-05,2025-07-07,10:00,,cancelled
+R0300,P39219,Vaccination,2025-03-14,2025-03-17,11:00,attended,not_cancelled
+R0901,P99399,General Service,2025-03-07,2025-03-19,08:00,no_show,not_cancelled
+R0308,P25118,Legal Aid,2025-08-07,2025-08-07,15:00,attended,not_cancelled
+R0780,P54020,General Service,2025-07-19,2025-07-25,10:30,attended,not_cancelled
+R0544,P72296,Tax Consultation,2025-09-05,2025-09-12,09:00,attended,not_cancelled
+R0812,P65057,General Service,2025-09-12,2025-10-06,14:00,attended,not_cancelled
+R0358,P80697,ID Renewal,2025-10-20,2025-10-22,13:30,attended,not_cancelled
+R0932,P89516,General Service,2025-12-06,2025-12-15,09:00,attended,not_cancelled
+R0390,P35313,Vaccination ,2025-05-01,2025-05-12,13:00,attended,not_cancelled
+R0636,P42087,General Service,2025-09-09,2025-09-11,08:00,cancelled,cancelled
+R0775,P35203,General Service,2025-05-28,2025-06-04,16:00,cancelled,cancelled
+R0618,P99593,Tax Consultation,2025-03-18,2025-03-25,12:30,no_show,not_cancelled
+R0693,P58393,Tax Consultation,2025-06-22,2025-06-26,10:00,attended,not_cancelled
+R0214,P17331,ID Renewal,2025-06-12,2025-06-23,08:00,attended,not_cancelled
+R0612,P42706,General Service,2025-08-14,2025-08-21,11:30,attended,not_cancelled
+R0503,P46585,General Service,2025-12-09,2025-12-15,09:00,attended,not_cancelled
+R0069,P82420,General Service,2025-10-20,2025-10-27,14:30,,not_cancelled
+R0445,P74042,General Service,2025-04-01,2025-04-28,09:00,Attended,not_cancelled
+R0004,P96752,General Service,2025-09-01,2025-09-08,15:30,no_show,not_cancelled
+R0220,P46500,General Service ,2025-03-03,2025-03-10,14:30,attended,not_cancelled
+R0529,P65302,Tax Consultation,2025-08-23,2025-09-05,12:00,attended,not_cancelled
+R0091,P40161,Vaccination,2025-08-11,2025-08-25,08:00,no_show,not_cancelled
+R0204,P27361,Vaccination,2025-04-10,2025-04-11,13:00,Attended ,not_cancelled
+R0135,P69929,General Service,2025-05-31,2025-06-03,08:30,attended,not_cancelled
+R0910,P18326,Tax Consultation,2025-04-20,2025-04-21,08:00,attended,not_cancelled
+R0509,P90301,ID Renewal,2025-10-26,2025-10-27,15:30,rescheduled,rescheduled
+R0192,P71213,ID Renewal,2025-09-30,2025-10-07,09:00,rescheduled,rescheduled
+R0497,P42098,General Service,2025-08-29,2025-08-29,14:00,Attended ,not_cancelled
+R0724,P96673,ID Renewal,2025-11-11,2025-11-19,12:30,attended,not_cancelled
+R0771,P54236,General Service,2025-11-26,2025-12-09,13:30,attended,not_cancelled
+R0272,P68446,ID Renewal,2025-08-09,2025-08-12,09:00,attended,not_cancelled
+R0201,P54020,Tax Consultation,2025-06-28,2025-07-25,09:30,attended,not_cancelled
+R0226,P19016,Tax Consultation,2025-09-11,2025-09-18,09:00,attended,not_cancelled
+R0386,P59735,General Service,2025-07-09,2025-07-09,23:30,attended,not_cancelled
+R0601,P26828,General Service,2025-02-24,2025-02-27,11:00,attended,not_cancelled
+R0634,P31643,ID Renewal,2025-05-16,2025-05-19,11:30,ATTENDED,not_cancelled
+R0252,P44970,General Service,2025-07-07,2025-07-07,11:00,attended,not_cancelled
+R0009,P73699,ID Renewal,2025-10-26,2025-10-27,12:30,attended,
+R0037,P66148,ID Renewal,2025-05-18,2025-05-26,08:00,attended,not_cancelled
+R0572,P16057,General Service,2025-07-07,2025-07-14,10:30,attended,not_cancelled
+R0195,P61990,ID Renewal,2025-06-05,2025-06-06,14:30,ATTENDED,not_cancelled
+R0326,P80468,General Service,2025-02-21,2025-02-24,11:30,cancelled,cancelled
+R0645,P96951,Vaccination,2025-08-04,2025-08-11,09:30,attended,not_cancelled
+R0103,P16590,ID Renewal,2025-02-10,2025-02-13,14:00,attended,not_cancelled
+R0444,P17100,Vaccination,2025-03-22,2025-03-26,10:00,attended,not_cancelled
+R0958,P77033,General Service,2025-02-12,2025-02-26,15:30,attended,not_cancelled
+R0885,P53279,General Service,2025-08-16,2025-08-18,09:00,attended,not_cancelled
+R0739,P83385,Vaccination,2025-11-23,2025-11-24,09:30,cancelled,cancelled
+R0526,P98039,ID Renewal,2025-09-05,2025-09-11,10:30,attended,not_cancelled
+R0643,P57472,Vaccination,2025-05-08,2025-05-16,12:30,rescheduled,rescheduled
+R0405,P19358,Vaccination,2025-06-18,2025-06-23,16:00,attended,not_cancelled
+R0903,P89131,Business License,2025-03-01,2025-03-07,13:30,attended,not_cancelled
+R0928,P54473,General Service,2025-04-05,2025-04-07,15:00,attended,not_cancelled
+R0161,P52504,ID Renewal,2025-11-28,2025-12-03,09:00,attended,not_cancelled
+R0907,P89276,Vaccination,2025-02-21,21/02/2025,13:00,attended,not_cancelled
+R0077,P41266,Business License,2025-02-14,2025-02-18,16:00,no_show,not_cancelled
+R0228,P96673,Business License,2025-05-20,2025-05-20,11:00,cancelled,cancelled
+R0863,P94246,General Service,2025-11-14,2025-12-22,08:30,attended,not_cancelled
+R0756,P63225,Tax Consultation,2025-04-29,2025-05-08,13:30,attended,not_cancelled
+R0120,P91959,ID Renewal,2025-11-09,2025-11-17,14:30,attended,cancelled
+R0667,P15778,General Service,2025-06-06,2025-07-21,09:00,No-Show,not_cancelled
+R0141,P35995,General Service,2025-05-12,2025-05-26,11:00,attended,not_cancelled
+R0089,P37607,General Service,2025-08-05,2025-08-06,08:30,attended,not_cancelled
+R0774,P68878,Business License,2025-03-20,2025-04-07,08:30,attended,not_cancelled
+R0706,P22097,ID Renewal,2025-07-13,2025-07-14,16:00,attended ,not_cancelled
+R0443,P11934,General Service,2025-06-12,2025-06-16,08:00,Attended,not_cancelled
+R0948,P62386,Tax Consultation,2025-10-06,2025-10-15,14:00,rescheduled,rescheduled
+R0123,P93507,ID Renewal,2025-08-11,2025-08-14,10:00,attended,not_cancelled
+R0113,P84668,ID Renewal,2025-03-09,2025-03-10,16:00,attended,not_cancelled
+R0303,P38043,General Service,2025-06-19,2025-06-19,16:00,attended,not_cancelled
+R0750,P44179,Vaccination,2025-08-24,2025-09-02,13:00,attended,not_cancelled
+R0768,P46265,Tax Consultation,2025-09-01,2025-09-04,16:00,Attended,not_cancelled
+R0534,P80545,General Service,2025-02-18,2025-02-19,10:00,ATTENDED,not_cancelled
+R0823,P33405,Vaccination,2025-07-20,2025-07-29,09:00,attended,not_cancelled
+R0916,P33416,General Service,2025-10-20,2025-10-27,16:00,attended,not_cancelled
+R0920,P54597,General Service,2025-06-13,2025-06-13,11:00,attended,not_cancelled
+R0289,P42591,General Service,2025-10-25,2025-11-03,13:30,attended,not_cancelled
+R0922,P62581,LEGAL AID,2025-07-18,2025-07-25,13:30,attended,not_cancelled
+R0720,P71953,ID Renewal,2025-02-01,2025-02-03,11:00,attended,not_cancelled
+R0889,P41850,ID Renewal,2025-05-17,2025-05-23,09:30,no_show,not_cancelled
+R0501,P51180,General Service,2025-10-21,2025-10-27,11:30,attended,not_cancelled
+R0007,P30289,General Service,2025-08-24,2025-10-01,12:30,,not_cancelled
+R0839,P88047,Vaccination,2025-02-03,2025-02-03,09:30,attended,cancelled
+R0878,P44718,General Service,2025-01-27,2025-02-06,16:00,no_show,not_cancelled
+R0553,P88047,ID Renewal,2025-01-08,2025-01-09,10:30,attended,not_cancelled
+R0041,P44993,ID Renewal,2025-05-27,2025-06-06,13:00,attended,not_cancelled
+R0613,P32810,General_Service,2025-01-13,2025-01-13,15:30,attended,not_cancelled
+R0029,P44522,Vaccination,2025-01-01,2025-01-13,10:00,attended,not_cancelled
+R0173,P96374,GENERAL SERVICE,2025-02-07,2025-02-17,13:30,attended,not_cancelled
+R0699,P81582,Vaccination,2025-10-06,2025-10-13,15:00,attended,not_cancelled
+R0566,P39389,Business License,2025-09-14,2025-09-22,08:30,attended,not_cancelled
+R0212,P33086,Vaccination,2025-05-11,2025-05-13,10:00,attended,cancelled
+R0099,P31299,General Service,2025-12-07,2025-12-08,13:00,attended,not_cancelled
+R0145,P73788,General Service,2025-09-12,2025-09-22,12:30,attended,not_cancelled
+R0286,P90676,Tax Consultation,2025-02-08,2025-02-10,12:30,attended,not_cancelled
+R0708,P83519,ID Renewal,2025-03-27,2025-03-27,13:30,attended,not_cancelled
+R0888,P52753,Tax Consultation,2025-03-25,2025-03-28,11:00,no_show,not_cancelled
+R0795,P76237,Legal Aid,2025-12-10,2025-12-15,15:30,cancelled,cancelled
+R0944,P80644,ID Renewal,2025-10-03,2025-10-10,14:30,attended,not_cancelled
+R0296,P26334,ID Renewal,2025-10-01,2025-10-06,15:30,attended,not_cancelled
+R0174,P25129,,2025-12-07,2025-12-08,08:30,rescheduled,rescheduled
+R0861,P21395,General Service,2025-02-17,2025-02-18,12:30,attended,not_cancelled
+R0753,P55745,General Service,2025-03-19,2025-03-19,12:30,Attended,not_cancelled
+R0499,P96900,ID Renewal,2025-05-28,2025-06-02,12:00,attended,not_cancelled
+R0281,P84341,Tax Consultation,2025-10-15,2025-11-03,09:30,attended,not_cancelled
+R0295,P29410,Vaccination,2025-12-05,2025-12-08,15:30,attended,not_cancelled
+R0748,P25906,General Service,2025-06-06,2025-06-30,12:30,No-Show,not_cancelled
+R0170,P51145,General Service,2025-02-03,2025-02-10,10:00,cancelled,cancelled
+R0292,P70515,General Service,2025-06-22,2025-07-03,15:00,attended,not_cancelled
+R0356,P45093,General Service,2025-07-24,2025-09-01,09:00,no_show,not_cancelled
+R0102,P23104,General_Service,2025-06-25,2025-07-04,15:00,cancelled,cancelled
+R0791,P22097,Tax Consultation,2025-06-13,2025-06-20,11:00,attended ,not_cancelled
+R0631,P88907,ID Renewal,2025-09-03,2025-09-26,15:00,attended,not_cancelled
+R0858,P79329,Tax Consultation,2025-04-25,2025-05-22,08:30,attended,not_cancelled
+R0285,P82309,Business License,2025-11-01,2025-11-11,09:00,attended,not_cancelled
+R0532,P65302,Tax Consultation,2025-06-15,2025-06-16,08:00,attended,not_cancelled
+R0441,P92960,Legal_Aid,2025-06-09,2025-06-20,11:30,no_show,not_cancelled
+R0216,P26361,General Service,2025-10-20,2025-10-22,15:30,attended,not_cancelled
+R0950,P14722,Vaccination,2025-12-02,2025-12-16,11:30,cancelled,cancelled
+R0909,P23970,General Service,2025-07-14,2025-07-21,09:00,attended,not_cancelled
+R0183,P19602,General Service,2025-10-11,2025-10-20,16:00,no_show,not_cancelled
+R0327,P31465,Vaccination,2025-03-29,2025-03-31,15:30,attended,not_cancelled
+R0394,P17100,General Service,2025-05-02,2025-05-09,12:00,attended,not_cancelled
+R0331,P25713,Tax Consultation,2025-02-27,2025-02-28,14:00,attended,not_cancelled
+R0293,P40512,ID Renewal,2025-10-16,2025-10-20,12:30,attended,not_cancelled
+R0912,P15229,General Service,2025-03-19,2025-03-20,14:00,attended,not_cancelled
+R0712,P24621,Tax Consultation,2025-11-08,2025-11-27,15:00,attended,not_cancelled
+R0952,P98781,General Service,2025-01-22,2025-02-03,14:30,attended,not_cancelled
+R0844,P83060,General Service,2025-08-26,2025-10-06,15:30,cancelled,cancelled
+R0531,P66179,ID Renewal,2025-02-19,2025-02-25,12:00,attended,not_cancelled
+R0578,P38080,business license,2025-06-01,2025-06-04,11:00,cancelled,cancelled
+R0050,P99192,General Service,2024-12-19,2025-01-07,12:00,no_show,not_cancelled
+R0792,P45774,Business License,2025-06-15,2025-06-20,10:30,cancelled,cancelled
+R0506,P70952,General Service,2025-11-06,2025-11-11,10:00,attended,not_cancelled
+R0305,P60432,GENERAL SERVICE,2025-08-31,2025-10-01,13:00,attended,not_cancelled
+R0238,P46585,ID RENEWAL,2024-12-20,2025-01-29,14:00,cancelled,cancelled
+R0100,P80010,Vaccination,2025-09-07,2025-09-17,13:30,attended,not_cancelled
+R0287,P20328,Vaccination,2025-01-30,2025-02-04,11:30,cancelled,cancelled
+R0603,P62350,Tax Consultation,2025-03-28,2025-04-04,12:30,cancelled,cancelled
+R0939,P36365,ID Renewal,2025-06-10,2025-07-24,08:00,attended,not_cancelled
+R0181,P10425,ID Renewal,2025-05-08,2025-05-12,09:00,rescheduled,rescheduled
+R0450,P91351,General Service,2025-10-11,2025-10-13,14:00,attended,not_cancelled
+R0329,P91678,General Service ,2025-01-28,2025-03-10,15:00,attended,not_cancelled
+R0389,P24322,General Service,2025-05-19,2025-06-05,13:00,attended,not_cancelled
+R0779,P99733,ID Renewal,2025-08-21,2025-09-15,15:00,no_show,not_cancelled
+R0864,P25129,Business License,2025-09-25,2025-09-26,13:30,attended,not_cancelled
+R0799,P26728,General Service,2025-06-18,2025-06-24,13:00,attended,not_cancelled
+R0379,P73993,ID Renewal,2025-06-12,2025-06-16,14:30,attended,not_cancelled
+R0722,P16175,ID Renewal,2025-11-15,2025-12-17,09:30,attended,not_cancelled
+R0608,P88504,ID Renewal ,2025-10-03,2025-10-03,11:00,attended,not_cancelled
+R0008,P91070,General Service,2025-02-02,2025-03-11,12:00,cancelled,cancelled
+R0156,P85674,General Service,2025-08-05,2025-08-18,11:30,attended,not_cancelled
+R0086,P97062,Vaccination,2025-07-05,2025-08-19,15:00,attended,not_cancelled
+R0522,P96752,Tax Consultation,1999-10-15,2025-10-27,13:00,attended,not_cancelled
+R0604,P42325,General Service,2025-03-08,2025-03-13,09:00,attended,not_cancelled
+R0188,P98501,ID Renewal,2025-09-26,2025-09-08,13:00,attended,not_cancelled
+R0138,P31579,Tax Consultation,2025-08-28,2025-09-08,,attended,not_cancelled
+R0717,P24322,ID Renewal,2025-08-03,2025-08-06,08:00,attended,not_cancelled
+R0489,P28289,General Service,2025-06-11,2025-06-12,12:30,attended,not_cancelled
+R0297,P21226,General Service,2025-03-02,2025-03-12,12:00,attended,not_cancelled
+R0447,P91070,General Service,2025-12-01,2025-12-08,08:00,attended,not_cancelled
+R0461,P19171,General Service,2025-06-29,2025-07-02,13:30,attended,not_cancelled
+R0857,P81482, General Service,2025-09-05,2025-10-15,14:00,no_show,not_cancelled
+R0788,P48427,Tax Consultation,2025-11-15,2025-12-01,09:30,attended,not_cancelled
+R0809,P42018,ID Renewal,2025-07-29,2025-08-11,11:30,no_show,not_cancelled
+R0364,P27361,Vaccination,2025-10-21,2025-10-22,10:00,attended,not_cancelled
+R0076,P66985,ID Renewal,2025-08-22,2025-08-25,11:00,attended,not_cancelled
+R0047,P27361,General Service,2025-02-18,2025-02-25,13:30,attended,not_cancelled
+R0740,P97153,Vaccination,2025-04-29,2025-05-08,13:00,attended,not_cancelled
+R0111,P37460,Vaccination,2025-09-21,2025-10-02,14:30,attended,not_cancelled
+R0632,P96673,ID Renewal,1999-05-14,2025-05-23,14:30,attended,not_cancelled
+R0887,P42092,General Service,2025-01-12,2025-02-13,10:30,attended,not_cancelled
+R0346,P26683,General Service,2025-07-22,2025-07-22,12:00,attended,not_cancelled
+R0747,P44760,General Service,2025-10-30,2025-11-03,14:30,attended,not_cancelled
+R0345,P28136,ID Renewal,2025-08-18,2025-08-22,11:30,ATTENDED,not_cancelled
+R0122,P10221,General Service,2025-06-16,2025-07-07,08:30,cancelled,cancelled
+R0837,P80381,General Service ,2025-10-28,2025-10-28,10:00,attended,not_cancelled
+R0876,P22156,Tax Consultation,2025-10-13,2025-11-24,10:00,no_show,not_cancelled
+R0248,P40021,ID Renewal,2025-07-30,2025-08-01,15:00,attended,not_cancelled
+R0571,P82357,ID Renewal,2025-01-30,2025-02-03,16:00,attended,not_cancelled
+R0714,P29313,General Service,2025-01-17,2025-01-20,12:30,attended,not_cancelled
+R0412,P67954, General Service,2025-04-14,2025-05-26,15:00,attended,not_cancelled
+R0556,P42493,General Service,2025-08-14,2025-09-22,11:30,attended,not_cancelled
+R0363,P71993,General Service,2025-01-21,2025-02-21,14:00,no_show,not_cancelled
+R0433,P28301,Vaccination,2025-11-16,2025-11-17,12:30,attended,not_cancelled
+R0398,P18392,Tax Consultation,2025-06-03,2025-06-16,08:00,cancelled,cancelled
+R0543,P46930,General Service,2025-11-29,2025-12-03,11:00,no_show,not_cancelled
+R0528,P33405,General Service,2025-02-01,2025-02-03,10:30,attended,not_cancelled
+R0136,P25906,Business License,2025-05-05,2025-05-26,12:00,attended,not_cancelled
+R0075,P38785,General Service,2025-02-04,2025-02-04,13:30,attended,not_cancelled
+R0777,P44237,ID Renewal,2025-04-21,2025-04-21,12:30,attended,not_cancelled
+R0707,P24993,Vaccination,2025-07-27,2025-08-07,10:30,no_show,not_cancelled
+R0025,P14722,General Service,2025-08-10,2025-09-23,10:00,ATTENDED,not_cancelled
+R0442,P35144,Business License,2024-12-26,2025-01-06,08:30,attended,not_cancelled
+R0035,P69829,General Service,2025-02-19,2025-03-27,09:00,attended,not_cancelled
+R0130,P29410,ID Renewal,2025-01-17,2025-01-22,09:30,attended,not_cancelled
+R0104,P49139,General Service,2025-01-09,2025-01-23,10:00,cancelled,cancelled
+R0761,P39154,General Service,2025-07-07,2025-07-30,08:30,attended,not_cancelled
+R0899,P97806,Business License,2025-04-21,2025-04-21,10:00,attended,not_cancelled
+R0729,P96900,Tax Consultation,2025-01-21,2025-02-17,09:00,attended,not_cancelled
+R0568,P81426,General Service,2025-03-27,2025-03-31,15:00,attended,not_cancelled
+R0270,P77839,Tax Consultation,2025-03-15,2025-03-27,08:30,rescheduled,rescheduled
+R0807,P83519,ID Renewal,2025-09-02,2025-09-15,12:30,attended,not_cancelled
+R0124,P91678,General Service,2025-07-29,2025-07-10,12:30,cancelled,cancelled
+R0171,P49829,ID Renewal,2025-01-09,2025-01-09,14:30,cancelled,cancelled
+R0016,P51104,General Service,2025-06-10,2025-06-12,12:30,attended,not_cancelled
+R0465,P89593,Vaccination,2025-12-06,2025-12-08,10:30,attended,not_cancelled
+R0276,P29410,General Service,2025-10-09,2025-10-16,08:30,attended,not_cancelled
+R0203,P80702,General Service,2025-07-02,2025-07-21,14:30,attended,not_cancelled
+R0648,P73092,Tax Consultation,2025-05-16,2025-05-19,10:30,attended,not_cancelled
+R0303,P38043,General Service,2025-06-19,2025-06-19,16:00,attended,not_cancelled
+R0838,P16590,,2025-01-20,2025-02-27,10:00,attended,not_cancelled
+R0152,P67954,Business License,2025-07-06,2025-07-17,09:00,attended,not_cancelled
+R0816,P33509,ID Renewal,2025-04-13,2025-04-14,12:00,attended,not_cancelled
+R0432,P67905,ID Renewal,2025-11-15,2025-11-19,11:30,no_show,not_cancelled
+R0329,P91678,General Service ,2025-01-28,2025-03-10,15:00,attended,not_cancelled
+R0084,P30676,Vaccination,2025-11-20,2025-11-21,10:30,no_show,not_cancelled
+R0121,P95181,Vaccination,2025-09-12,2025-09-26,15:00,attended,not_cancelled
+R0669,,Tax Consultation,2025-07-12,2025-07-14,16:00,attended,not_cancelled
+R0350,P63264,General Service,2025-05-15,2025-05-19,14:30,attended,not_cancelled
+R0294,P34957,General Service,2025-12-02,2025-12-08,12:30,attended,not_cancelled
+R0267,P15014,General Service,2025-09-06,2025-09-15,14:00,attended,not_cancelled
+R0621,P66179,ID Renewal,2025-06-14,2025-06-16,14:00,attended,not_cancelled
+R0142,P67912,ID Renewal,2025-06-01,2025-06-06,11:00,attended,not_cancelled
+R0682,P40784,General Service,2025-07-24,2025-08-06,15:30,attended,not_cancelled
+R0599,P52840,General Service,2025-02-24,2025-02-24,10:30,attended,not_cancelled
+R0691,P51245,ID Renewal,2025-02-20,2025-03-03,09:30,attended,not_cancelled
+R0902,P51245,General Service,2025-02-23,2025-03-04,15:30,no_show,not_cancelled
+R0796,P21915,ID Renewal,2025-09-15,2025-09-22,08:00,attended,not_cancelled
+R0251,P85849,General Service,2025-01-23,2025-01-31,10:30,attended,not_cancelled
+R0551,P80697,General Service,2025-02-03,2025-02-07,09:30,attended,not_cancelled
+R0129,P10074,Vaccination,2025-09-13,2025-10-28,11:30,attended,not_cancelled
+R0584,P26334,id renewal,2025-03-21,2025-03-26,08:00,attended,not_cancelled
+R0810,P31632,ID Renewal,2025-12-12,2025-12-22,10:00,attended,not_cancelled
+R0854,P95477,ID Renewal,2025-06-19,2025-06-25,12:00,attended,not_cancelled
+R0040,P67433,Tax Consultation,2025-03-28,2025-04-07,,attended,not_cancelled
+R0460,P49829,ID Renewal ,2025-10-11,2025-10-20,08:00,cancelled,cancelled
+R0236,P38221,Vaccination,2025-07-16,2025-07-21,10:00,attended,not_cancelled
+R0620,P50306,ID Renewal,2025-06-08,2025-06-16,14:00,,not_cancelled
+R0496,P91183,ID Renewal,2025-06-23,2025-06-30,15:30,attended,not_cancelled
+R0670,P22676,ID Renewal,2025-11-13,2025-11-17,10:30,attended,not_cancelled
+R0820,P37653,Legal Aid,2025-11-01,2025-11-14,08:30,attended,not_cancelled
+R0079,P13804,Tax Consultation,2025-12-01,2025-12-19,14:00,attended,not_cancelled
+R0518,P15229,ID Renewal,2025-10-04,2025-10-15,15:00,attended,not_cancelled
+R0574,P49321,General Service,2025-09-16,2025-09-22,14:30,no_show,not_cancelled
+R0361,P77889,Vaccination,2025-02-12,2025-02-13,08:00,attended,not_cancelled
+R0128,P13365,Tax Consultation,2025-06-17,2025-06-24,09:30,attended,not_cancelled
+R0831,P40007,ID Renewal,2025-12-12,2025-12-19,10:00,attended,not_cancelled
+R0420,P22280,General Service,2024-12-31,2025-01-10,11:30,rescheduled,rescheduled
+R0852,P10425,General Service,2025-11-12,2025-12-08,16:00,attended,not_cancelled
+R0456,P77561,ID Renewal,2025-03-17,2025-04-24,,attended,not_cancelled
+R0247,P93136,Tax Consultation,2025-03-19,2025-03-24,09:00,attended,not_cancelled
+R0710,P25866,ID Renewal,2025-01-16,2025-01-30,12:30,attended,not_cancelled
+R0119,P70637,Legal Aid,2025-09-19,2025-09-26,09:30,attended,not_cancelled
+R0767,P69929,Vaccination,2025-04-10,2025-05-19,08:00,no_show,not_cancelled
+R0323,P35825,ID Renewal,2025-08-26,2025-08-29,15:00,attended,not_cancelled
+R0467,P45992,Business License,2025-03-12,2025-03-14,10:30,cancelled,cancelled
+R0237,P57447,ID Renewal,2025-06-08,2025-06-18,12:00,attended,not_cancelled
+R0371,P42591,General Service,2025-10-26,2025-10-27,10:00,cancelled,cancelled
+R0787,P87128,General Service,2025-12-15,2025-12-18,12:00,attended,not_cancelled
+R0819,P98039,Tax Consultation,2025-11-05,2025-11-11,14:30,attended,not_cancelled
+R0249,P53369,ID Renewal,2025-03-09,2025-03-13,11:00,attended,not_cancelled
+R0337,P40735,Tax Consultation,2025-04-17,2025-04-21,08:30,attended,not_cancelled
+R0250,P92240,Business License,2025-02-10,2025-02-10,11:00,attended,not_cancelled
+R0301,P95477,General Service,2025-06-15,2025-06-16,08:30,cancelled,cancelled
+R0590,P15229,General Service,2025-07-28,2025-08-06,15:00,attended,not_cancelled
+R0200,P68800,general service,2025-03-24,2025-04-11,13:30,attended,not_cancelled
+R0276,P29410,General Service,2025-10-09,2025-10-16,08:30,attended,not_cancelled
+R0951,P23473,General Service,2025-10-15,2025-11-10,13:00,attended,not_cancelled
+R0676,P43972,ID Renewal,2025-04-22,2025-04-24,10:30,cancelled,cancelled
+R0533,P80798,ID_Renewal,2025-05-07,2025-05-14,11:00,cancelled,cancelled
+R0538,P53540,ID Renewal,2025-07-26,2025-08-14,11:00,no_show,not_cancelled
+R0676,P43972,ID Renewal,2025-04-22,2025-04-24,10:30,cancelled,cancelled
+R0484,P39451,Vaccination,2025-03-07,2025-03-10,12:00,attended,not_cancelled
+R0906,P44795,Tax Consultation,2025-06-18,18/06/2025,10:00,attended,not_cancelled
+R0053,P30926,id renewal,2025-01-06,2025-01-28,16:00,attended,not_cancelled
+R0818,P98777,General Service,2025-01-05,2025-01-09,08:30,rescheduled,rescheduled
+R0541,P65255,Tax Consultation,2025-10-06,2025-10-09,11:30,cancelled,cancelled
+R0125,P99353,ID Renewal,2025-07-07,2025-07-16,13:00,attended,not_cancelled
+R0751,P18834,ID Renewal,2025-01-18,2025-01-27,15:30,no_show,not_cancelled
+R0552,P71069,Tax Consultation,2024-12-14,2025-01-27,10:00,rescheduled,rescheduled
+R0429,P59797,Tax Consultation,2025-08-02,2025-07-18,13:30,attended,not_cancelled
+R0752,P28289,Tax Consultation,2025-07-12,2025-07-17,11:00,attended,not_cancelled
+R0562,P95180,General Service,2025-08-25,2025-08-28,11:00,attended,not_cancelled
+R0256,P13804,General Service,2025-06-08,2025-07-08,11:30,no_show,not_cancelled
+R0589,P91416,ID Renewal,2025-07-03,2025-07-14,14:00,attended,not_cancelled
+R0516,P38657,ID Renewal,2025-03-15,2025-03-17,08:00,cancelled,cancelled
+R0579,P51104,Vaccination,2025-09-04,2025-09-11,16:00,attended ,not_cancelled
+R0230,P15209,ID Renewal,2025-09-23,2025-09-24,11:00,attended,not_cancelled
+R0924,P73993,General Service,2025-03-31,2025-03-31,16:00,attended,not_cancelled
+R0081,P83975,General Service ,2025-03-06,2025-03-12,16:00,rescheduled,rescheduled
+R0665,P89131,General Service,2025-08-12,2025-08-26,12:00,no_show,not_cancelled
+R0781,P76542,Tax Consultation,2025-02-04,2025-02-24,14:00,no_show,not_cancelled
+R0391,P18981,Vaccination,2025-07-21,2025-07-21,11:30,,not_cancelled
+R0891,P85880,General Service,2025-05-04,2025-05-21,10:00,attended,not_cancelled
+R0744,P20561,ID Renewal,2024-12-10,2025-01-13,15:00,ATTENDED,not_cancelled
+R0673,P99016,ID Renewal,2025-07-24,2025-08-11,14:30,rescheduled,rescheduled
+R0034,P96511,General Service,2025-09-10,2025-09-17,10:00,attended,not_cancelled
+R0597,P40828,Tax Consultation,2024-12-07,2025-01-14,12:00,no_show,not_cancelled
+R0851,P58944,Vaccination,1999-12-11,2025-12-18,14:30,attended,not_cancelled
+R0388,P42098,Vaccination,2025-04-25,2025-05-01,11:00,attended,not_cancelled
+R0221,P18326,General Service,2025-03-13,2025-03-17,14:00,attended,not_cancelled
+R0353,P59192,ID_Renewal,2025-04-27,2025-06-06,10:00,attended,not_cancelled
+R0730,P39389,ID Renewal,2025-06-11,2025-07-08,14:00,attended,not_cancelled
+R0596,P64377,General Service,2025-10-23,2025-10-30,15:30,attended,not_cancelled
+R0803,P33509,General Service,2025-02-07,2025-02-17,13:30,no_show,not_cancelled
+R0521,P89516,ID Renewal,2025-12-22,2025-12-22,12:30,attended,not_cancelled
+R0760,P83920,ID Renewal,2025-06-03,2025-07-16,15:30,no_show,not_cancelled
+R0800,P43386,Legal Aid,2025-08-19,2025-08-20,08:00,cancelled,cancelled
+R0733,P93136,Business License,2025-03-11,2025-04-23,08:00,attended,not_cancelled
+R0925,P59797,ID Renewal,2025-05-27,2025-06-03,13:30,attended,not_cancelled
+R0321,P33416,Tax Consultation,2025-10-07,2025-11-17,08:30,cancelled,cancelled
+R0828,P31992,Tax Consultation,2025-10-19,2025-11-10,09:00,attended,not_cancelled
+R0217,P42706,General Service,2025-08-16,2025-08-19,15:00,cancelled,cancelled
+R0624,P63883,ID Renewal,2025-06-30,2025-07-07,14:30,attended,not_cancelled
+R0109,P42953,ID Renewal,2025-07-08,2025-07-10,16:00,attended,not_cancelled
+R0027,P89131,General Service,2025-05-01,2025-05-08,14:00,Attended ,not_cancelled
+R0606,P83975,General Service,2025-11-08,2025-11-10,11:00,attended,not_cancelled
+R0154,P69929,Tax Consultation,2025-07-04,2025-08-11,14:00,no_show,not_cancelled
+R0298,P34931,Business License,2025-06-08,2025-06-12,14:30,attended,not_cancelled
+R0934,P99065,General Service,2025-02-20,2025-03-05,12:00,attended,not_cancelled
+R0378,P23434,Vaccination,2025-06-22,2025-08-04,12:00,attended,not_cancelled
+R0165,P50768, ID Renewal,2025-08-22,2025-09-17,15:00,rescheduled,rescheduled
+R0032,P70217,Legal Aid,2025-08-21,2025-08-21,10:30,attended,not_cancelled
+R0637,P82512,General Service,2025-12-11,2025-12-15,09:00,attended,not_cancelled
+R0302,P86099,General Service,2025-03-12,2025-03-13,14:30,attended,not_cancelled
+R0482,P13552,General Service,2025-01-31,2025-01-31,09:30,attended,not_cancelled
+R0384,P24993,General Service,2025-07-20,2025-07-21,14:00,attended,not_cancelled
+R0668,P83385,General Service,2025-05-22,2025-06-02,10:00,attended,not_cancelled
+R0418,P88104,VACCINATION,2025-04-15,2025-05-23,14:30,no_show,not_cancelled
+R0344,P65057,General Service,2025-12-07,2025-12-11,13:00,attended,not_cancelled
+R0369,P96163,General Service,2025-07-08,2025-07-10,09:30,Attended ,not_cancelled
+R0808,P19508,Vaccination,2025-08-11,2025-08-18,12:00,attended,not_cancelled
+R0622,P27601,ID Renewal,2025-09-19,2025-09-22,08:30,attended,not_cancelled
+R0335,P14165,Tax Consultation,2025-12-05,2025-12-17,12:30,attended,not_cancelled
+R0026,P51114,General Service,2025-10-30,2025-11-03,15:30,attended,not_cancelled
+R0147,P94939,Tax Consultation,2025-01-09,2025-02-17,16:00,,not_cancelled
+R0290,P70515,Tax Consultation,2025-03-31,2025-03-31,11:00,attended,not_cancelled
+R0897,P14165,General Service,2025-07-09,2025-07-21,08:00,rescheduled,rescheduled
+R0437,P62581,Vaccination,2025-06-10,10/06/2025,09:00,attended,not_cancelled
+R0658,P30033,Vaccination,2025-07-09,2025-08-15,10:00,attended,not_cancelled
+R0074,P79616,ID Renewal,2025-09-01,2025-09-03,15:00,attended,not_cancelled
+R0426,P55082,General Service,2025-10-28,2025-11-03,09:30,attended,not_cancelled
+R0698,P63269,General Service,2025-05-14,2025-06-10,13:00,no_show,not_cancelled
+R0843,P70946,General Service,2025-02-22,2025-02-25,13:00,CANCELLED,cancelled
+R0850,P89069,Business License,2025-07-23,2025-08-11,09:00,attended,not_cancelled
+R0381,P97670,ID Renewal,2025-06-07,2025-07-01,14:00,attended,not_cancelled
+R0585,P53540,General Service,2025-10-31,2025-12-15,10:00,attended,not_cancelled
+R0334,P84668,General Service,2025-12-03,2025-12-04,10:30,attended,not_cancelled
+R0209,P42706,General Service,2025-04-16,2025-04-23,13:30,attended,not_cancelled
+R0243,P92544,Vaccination,2025-02-27,2025-03-17,14:00,cancelled,cancelled
+R0929,P80798,Tax Consultation,2025-01-19,2025-01-27,13:30,,not_cancelled
+R0524,P40982,General Service,2025-03-09,2025-03-11,16:00,cancelled,cancelled
+R0116,P12560,General Service,2025-05-05,2025-05-21,11:00,attended,not_cancelled
+R0455,P17492,General Service,2025-06-02,2025-06-02,08:00,attended,not_cancelled
+R0520,P63269,ID Renewal,2025-03-17,2025-03-19,16:00,attended,not_cancelled
+R0080,P74032,Business License,2025-07-03,2025-07-04,12:30,attended,not_cancelled
+R0112,P85456,General Service,2025-06-02,2025-07-01,10:00,attended,not_cancelled
+R0359,P24208,General Service,2025-05-14,2025-05-27,13:30,attended,not_cancelled
+R0241,P66333,General Service,2025-06-02,2025-06-12,09:30,ATTENDED,not_cancelled
+R0615,P31798,General Service,2025-03-01,2025-03-10,11:30,attended,not_cancelled
+R0046,P43065,Tax Consultation,2025-09-12,2025-09-15,14:30,attended,not_cancelled
+R0736,P82309,Tax Consultation,2025-11-23,2025-12-01,08:30,attended,not_cancelled
+R0554,P12552,Vaccination,2025-03-13,2025-03-20,12:00,attended,not_cancelled
+R0362,P74032,ID Renewal,2025-09-16,2025-10-09,15:30,no_show,not_cancelled
+R0870,P36365,General Service,2025-08-11,2025-08-18,08:00,attended,not_cancelled
+R0879,P99016,General Service,2025-06-12,2025-06-18,08:30,no_show,not_cancelled
+R0866,P35203,General Service,2024-12-11,2025-01-24,15:00,attended,not_cancelled
+R0695,P97416,Tax Consultation,2025-03-18,2025-03-24,16:00,attended,not_cancelled
+R0017,P38893,Tax Consultation,2025-01-10,2025-01-27,14:30,attended,not_cancelled
+R0264,P80575,Tax Consultation,2025-11-13,2025-11-17,11:30,no_show,not_cancelled
+R0585,P53540,General Service,2025-10-31,2025-12-15,10:00,attended,not_cancelled
+R0732,P67154,Tax Consultation,2025-10-14,2025-11-24,12:30,no_show,not_cancelled
+R0063,P61876,ID Renewal,2025-02-18,2025-02-21,16:00,attended,not_cancelled
+R0234,P64321,General Service,2025-09-17,2025-09-17,15:00,no_show,not_cancelled
+R0735,P12540,Tax Consultation,2025-09-24,2025-09-30,12:00,attended,not_cancelled
+R0567,P73788,Vaccination,2024-12-27,2025-01-13,14:30,no_show,not_cancelled
+R0043,P16057,General Service,2025-02-25,2025-03-03,11:30,,not_cancelled
+R0325,P55830,Vaccination,2025-06-17,2025-06-30,13:30,attended,not_cancelled
+R0583,P64987,ID Renewal,2025-08-19,2025-08-25,10:30,,not_cancelled
+R0451,P40735,Tax Consultation,2025-09-07,2025-09-12,14:00,attended,not_cancelled
+R0882,P61856,Tax Consultation,2025-10-29,2025-11-03,14:00,rescheduled,rescheduled
+R0519,P23396,ID Renewal,2025-07-30,2025-08-04,13:30,,cancelled
+R0701,P95181,ID Renewal,2025-05-16,2025-06-16,16:00,attended,not_cancelled
+R0189,P90120,General Service,2025-07-23,2025-07-28,13:30,,rescheduled
+R0040,P67433,Tax Consultation,2025-03-28,2025-04-07,,attended,not_cancelled
+R0671,P69638,ID Renewal,2025-09-13,2025-09-16,16:00,attended,not_cancelled
+R0118,P92213,General Service,2025-11-05,2025-11-12,10:00,attended,not_cancelled
+R0239,P51104,Vaccination,2025-01-02,2025-01-10,13:30,attended,not_cancelled
+R0051,P27477,ID Renewal,2025-03-13,2025-03-14,08:00,attended,not_cancelled
+R0672,P73788,ID Renewal,2025-12-22,2025-12-22,12:30,ATTENDED,not_cancelled
+R0633,P40512,ID Renewal,2025-12-20,2025-12-22,12:30,attended,not_cancelled
+R0893,P19880,General Service,2025-09-10,2025-10-15,11:00,attended,not_cancelled
+R0151,P59857,ID Renewal,2025-01-14,2025-01-22,12:30,attended,not_cancelled
+R0179,P44814,Tax Consultation,2025-01-30,2025-02-03,09:30,attended,not_cancelled
+R0646,P88104,General Service,2025-01-31,2025-02-03,10:30,attended,not_cancelled
+R0233,P97416,ID Renewal,2025-05-21,2025-05-23,09:30,no_show,not_cancelled
+R0131,P16057,General Service,2025-07-27,2025-09-04,08:30,attended,not_cancelled
+R0507,P96374,Tax Consultation,2025-08-08,2025-09-01,14:00,no_show,not_cancelled
+R0890,P86622,General Service,2025-11-30,2025-12-01,11:30,attended,not_cancelled
+R0266,P24592,Vaccination,2025-02-06,2025-02-10,13:30,no_show,not_cancelled
+R0283,P97538,ID Renewal,2025-05-03,2025-05-07,08:30,attended,not_cancelled
+R0806,P49240,General Service,2025-01-01,2025-01-08,08:00,attended,not_cancelled
+R0785,P77561,General Service,2025-08-29,2025-09-11,15:00,cancelled,cancelled
+R0265,P59192,General Service,2025-11-27,2025-11-27,09:00,attended,not_cancelled
+R0185,P30257,ID Renewal,2025-06-02,2025-06-09,12:00,no_show,not_cancelled
+R0452,P81511,Legal Aid,2025-06-12,2025-06-20,09:00,rescheduled,rescheduled
+R0066,P22097,General Service,2025-08-07,2025-09-12,16:00,no_show,not_cancelled
+R0371,P42591,General Service,2025-10-26,2025-10-27,10:00,cancelled,cancelled
+R0322,P20328,ID Renewal,2025-09-12,2025-09-15,13:00,attended,not_cancelled
+R0565,P79616,ID Renewal,2025-05-04,2025-05-12,11:30,attended,not_cancelled
+R0625,P23396,General Service,2025-03-01,05/03/2025,13:00,attended,not_cancelled
+R0919,P73092,ID Renewal,2025-07-09,2025-07-10,13:00,Cancelled,cancelled
+R0284,P17665,General Service,2025-12-12,2025-12-22,09:30,attended,not_cancelled
+R0082,P19287,ID Renewal,2025-04-23,2025-04-25,13:00,attended,not_cancelled
+R0016,P51104,General Service,2025-06-10,2025-06-12,12:30,attended,not_cancelled
+R0594,P17665,Vaccination,2025-04-18,2025-04-30,08:00,no_show,not_cancelled
+R0060,P13804,Business License,2025-07-03,2025-07-07,09:30,attended ,not_cancelled
+R0419,,General Service,2025-08-09,2025-09-15,11:00,no_show,not_cancelled
+R0224,P31465,General Service,2025-05-21,2025-05-27,09:00,attended,not_cancelled
+R0570,P67654,Vaccination,2024-12-28,2025-01-22,12:30,attended,not_cancelled
+R0865,,General Service,2025-02-13,2025-03-07,12:30,attended,not_cancelled
+R0654,P12540,ID Renewal,2025-02-06,2025-02-18,08:00,attended,not_cancelled
+R0492,P23970,Vaccination,2025-05-24,2025-06-09,13:00,no_show,not_cancelled
+R0368,P30032,ID Renewal,2025-10-31,2025-11-11,08:00,no_show,
+R0677,P73654,General Service,2025-07-28,2025-07-28,09:30,cancelled,cancelled
+R0038,P98259,Business License,2025-11-06,2025-11-12,13:30,attended,not_cancelled
+R0478,P44970,Vaccination,2025-02-02,2025-02-03,14:30,attended,not_cancelled

@@ -1,0 +1,16 @@
+group,dimension,attended,no_show,cancelled,rescheduled,total_visits,denominator,attendance_rate,no_show_rate,cancel_rate,resched_rate,margin_of_error,small_group
+0-3 days,lead_band,232,20,30,9,291,252,0.921,0.079,0.103,0.031,0.033,False
+4-7 days,lead_band,181,32,16,15,244,213,0.85,0.15,0.066,0.061,0.048,False
+8-14 days,lead_band,126,35,18,8,187,161,0.783,0.217,0.096,0.043,0.064,False
+15+ days,lead_band,118,46,11,6,181,164,0.72,0.28,0.061,0.033,0.069,False
+business license,appt_type,48,4,8,0,60,52,0.923,0.077,0.133,0.0,0.072,False
+general service,appt_type,268,48,29,15,360,316,0.848,0.152,0.081,0.042,0.04,False
+id renewal,appt_type,164,27,19,8,218,191,0.859,0.141,0.087,0.037,0.049,False
+legal aid,appt_type,14,6,3,1,24,20,0.7,0.3,0.125,0.042,0.201,True
+tax consultation,appt_type,82,23,10,9,124,105,0.781,0.219,0.081,0.073,0.079,False
+unknown,appt_type,5,2,0,1,8,7,0.714,0.286,0.0,0.125,0.335,True
+vaccination,appt_type,76,23,6,4,109,99,0.768,0.232,0.055,0.037,0.083,False
+Early 08-09,time_band,80,24,10,7,121,104,0.769,0.231,0.083,0.058,0.081,False
+Morning 09-12,time_band,232,35,25,13,305,267,0.869,0.131,0.082,0.043,0.04,False
+Midday 12-15,time_band,235,44,22,12,313,279,0.842,0.158,0.07,0.038,0.043,False
+Late 15-17,time_band,94,29,17,6,146,123,0.764,0.236,0.116,0.041,0.075,False

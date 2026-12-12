@@ -1,0 +1,6 @@
+pandas
+matplotlib
+seaborn
+streamlit>=1.50
+altair
+jupyter

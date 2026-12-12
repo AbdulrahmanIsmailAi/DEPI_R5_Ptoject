@@ -1,0 +1,14 @@
+step,rows_excluded,rows_remaining
+raw file loaded,0,1000
+exact duplicate rows,40,960
+appointment_type missing (8 rows kept as unknown),0,960
+date missing or unreadable,0,960
+appointment date outside 2025,6,954
+appointment before booking date,10,944
+booking more than 120 days ahead (implausible),5,939
+outcome filled from cancellation_status (4 rows kept),0,939
+outcome missing and cannot be derived,26,913
+outcome contradicts cancellation_status,10,903
+"scheduled_time missing/invalid (18 rows kept, left out of time comparison only)",0,903
+"repeated booking: same person, type and day (2 rows flagged and kept)",0,903
+appointment date range after cleaning: 2025-01-06 to 2025-12-22,0,903

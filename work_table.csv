@@ -1,0 +1,904 @@
+appt_type,lead_band,time_band,outcome
+general service,4-7 days,Midday 12-15,attended
+general service,15+ days,Morning 09-12,rescheduled
+vaccination,4-7 days,Late 15-17,no_show
+id renewal,0-3 days,Early 08-09,no_show
+id renewal,4-7 days,Morning 09-12,rescheduled
+vaccination,4-7 days,Late 15-17,attended
+id renewal,8-14 days,Late 15-17,no_show
+general service,15+ days,Midday 12-15,no_show
+general service,0-3 days,Late 15-17,attended
+general service,0-3 days,Late 15-17,no_show
+tax consultation,0-3 days,Early 08-09,no_show
+vaccination,4-7 days,Midday 12-15,attended
+vaccination,0-3 days,Midday 12-15,attended
+business license,8-14 days,Morning 09-12,cancelled
+id renewal,4-7 days,Midday 12-15,rescheduled
+id renewal,15+ days,Midday 12-15,cancelled
+general service,15+ days,Midday 12-15,attended
+id renewal,0-3 days,Late 15-17,attended
+general service,0-3 days,Early 08-09,attended
+vaccination,8-14 days,Morning 09-12,attended
+general service,15+ days,Morning 09-12,attended
+id renewal,15+ days,Early 08-09,no_show
+legal aid,0-3 days,Morning 09-12,attended
+legal aid,4-7 days,Late 15-17,attended
+general service,0-3 days,Midday 12-15,attended
+general service,4-7 days,Late 15-17,attended
+vaccination,15+ days,Morning 09-12,attended
+vaccination,15+ days,Midday 12-15,attended
+general service,4-7 days,Morning 09-12,attended
+unknown,15+ days,Midday 12-15,no_show
+general service,15+ days,Midday 12-15,no_show
+general service,4-7 days,Midday 12-15,attended
+business license,0-3 days,Early 08-09,attended
+business license,4-7 days,Morning 09-12,attended
+id renewal,15+ days,Morning 09-12,attended
+id renewal,0-3 days,Morning 09-12,attended
+tax consultation,0-3 days,,cancelled
+legal aid,4-7 days,Early 08-09,no_show
+id renewal,4-7 days,Midday 12-15,attended
+general service,8-14 days,Morning 09-12,attended
+vaccination,4-7 days,Morning 09-12,rescheduled
+id renewal,4-7 days,Early 08-09,attended
+general service,4-7 days,Morning 09-12,attended
+id renewal,8-14 days,Midday 12-15,attended
+business license,0-3 days,Late 15-17,cancelled
+unknown,4-7 days,Midday 12-15,attended
+general service,15+ days,Morning 09-12,attended
+id renewal,15+ days,Midday 12-15,attended
+business license,0-3 days,Morning 09-12,attended
+id renewal,8-14 days,Morning 09-12,attended
+tax consultation,0-3 days,Morning 09-12,attended
+general service,4-7 days,Morning 09-12,rescheduled
+general service,0-3 days,Midday 12-15,attended
+vaccination,4-7 days,Midday 12-15,attended
+id renewal,0-3 days,Early 08-09,attended
+business license,15+ days,Morning 09-12,attended
+vaccination,4-7 days,Morning 09-12,attended
+id renewal,4-7 days,Midday 12-15,attended
+tax consultation,15+ days,Morning 09-12,attended
+vaccination,15+ days,Midday 12-15,rescheduled
+business license,4-7 days,Morning 09-12,attended
+tax consultation,4-7 days,Morning 09-12,attended
+id renewal,0-3 days,Morning 09-12,attended
+tax consultation,0-3 days,Late 15-17,attended
+vaccination,15+ days,Midday 12-15,no_show
+business license,4-7 days,Midday 12-15,attended
+vaccination,15+ days,Midday 12-15,no_show
+general service,8-14 days,Morning 09-12,no_show
+general service,0-3 days,Midday 12-15,attended
+general service,0-3 days,Morning 09-12,attended
+general service,8-14 days,Morning 09-12,cancelled
+general service,15+ days,Early 08-09,no_show
+general service,8-14 days,Midday 12-15,attended
+general service,15+ days,Midday 12-15,no_show
+general service,15+ days,Morning 09-12,attended
+id renewal,4-7 days,Late 15-17,attended
+general service,8-14 days,Morning 09-12,no_show
+tax consultation,0-3 days,Early 08-09,rescheduled
+general service,0-3 days,Late 15-17,rescheduled
+general service,15+ days,Early 08-09,no_show
+general service,0-3 days,Midday 12-15,attended
+unknown,4-7 days,Early 08-09,no_show
+general service,15+ days,Midday 12-15,attended
+id renewal,8-14 days,Midday 12-15,cancelled
+tax consultation,0-3 days,Morning 09-12,attended
+general service,0-3 days,Midday 12-15,attended
+tax consultation,8-14 days,Morning 09-12,attended
+id renewal,0-3 days,Late 15-17,attended
+business license,0-3 days,Morning 09-12,attended
+general service,0-3 days,Midday 12-15,attended
+general service,0-3 days,Morning 09-12,attended
+id renewal,15+ days,Late 15-17,attended
+id renewal,15+ days,Early 08-09,no_show
+general service,4-7 days,Midday 12-15,cancelled
+business license,4-7 days,Morning 09-12,cancelled
+general service,15+ days,Morning 09-12,attended
+tax consultation,8-14 days,,attended
+vaccination,4-7 days,Midday 12-15,attended
+id renewal,4-7 days,Late 15-17,attended
+tax consultation,8-14 days,Early 08-09,no_show
+general service,4-7 days,Morning 09-12,attended
+general service,4-7 days,Midday 12-15,attended
+general service,15+ days,Midday 12-15,attended
+vaccination,0-3 days,Midday 12-15,attended
+general service,0-3 days,Midday 12-15,attended
+tax consultation,4-7 days,Morning 09-12,no_show
+id renewal,15+ days,Midday 12-15,attended
+general service,15+ days,Morning 09-12,attended
+tax consultation,15+ days,Early 08-09,attended
+general service,0-3 days,Midday 12-15,attended
+general service,4-7 days,Morning 09-12,no_show
+vaccination,8-14 days,Morning 09-12,no_show
+general service,0-3 days,Early 08-09,attended
+general service,4-7 days,Late 15-17,no_show
+id renewal,8-14 days,Early 08-09,attended
+id renewal,15+ days,Early 08-09,attended
+vaccination,0-3 days,Midday 12-15,attended
+id renewal,8-14 days,Morning 09-12,attended
+general service,4-7 days,Morning 09-12,attended
+general service,0-3 days,Midday 12-15,attended
+general service,4-7 days,Midday 12-15,attended
+tax consultation,0-3 days,Morning 09-12,attended
+general service,4-7 days,Midday 12-15,attended
+general service,0-3 days,Late 15-17,attended
+general service,4-7 days,Late 15-17,rescheduled
+general service,15+ days,Early 08-09,attended
+general service,4-7 days,Midday 12-15,attended
+vaccination,4-7 days,Morning 09-12,rescheduled
+id renewal,4-7 days,Late 15-17,attended
+tax consultation,15+ days,Midday 12-15,attended
+general service,8-14 days,Midday 12-15,no_show
+vaccination,0-3 days,Morning 09-12,attended
+id renewal,8-14 days,Midday 12-15,attended
+id renewal,8-14 days,Late 15-17,attended
+unknown,0-3 days,Morning 09-12,attended
+general service,8-14 days,,attended
+business license,4-7 days,Midday 12-15,attended
+vaccination,0-3 days,Morning 09-12,attended
+id renewal,15+ days,Morning 09-12,attended
+id renewal,8-14 days,Morning 09-12,attended
+general service,15+ days,Midday 12-15,attended
+id renewal,15+ days,Late 15-17,attended
+legal aid,15+ days,,attended
+vaccination,4-7 days,Late 15-17,attended
+general service,0-3 days,Late 15-17,attended
+id renewal,8-14 days,Morning 09-12,attended
+business license,15+ days,Morning 09-12,attended
+id renewal,15+ days,Midday 12-15,attended
+general service,4-7 days,Midday 12-15,attended
+business license,0-3 days,Early 08-09,attended
+general service,8-14 days,Late 15-17,no_show
+tax consultation,0-3 days,Midday 12-15,no_show
+general service,0-3 days,Late 15-17,attended
+business license,4-7 days,Midday 12-15,attended
+general service,0-3 days,Midday 12-15,attended
+general service,15+ days,Morning 09-12,attended
+tax consultation,4-7 days,,attended
+id renewal,4-7 days,Morning 09-12,no_show
+id renewal,4-7 days,Late 15-17,no_show
+unknown,4-7 days,Early 08-09,attended
+tax consultation,0-3 days,Late 15-17,attended
+tax consultation,0-3 days,Midday 12-15,attended
+general service,4-7 days,Early 08-09,no_show
+general service,8-14 days,Early 08-09,attended
+general service,4-7 days,Midday 12-15,attended
+general service,8-14 days,Midday 12-15,no_show
+tax consultation,8-14 days,Late 15-17,cancelled
+tax consultation,0-3 days,Early 08-09,attended
+id renewal,0-3 days,Midday 12-15,attended
+general service,4-7 days,Early 08-09,rescheduled
+general service,15+ days,Morning 09-12,attended
+id renewal,4-7 days,Morning 09-12,attended
+id renewal,4-7 days,Midday 12-15,attended
+general service,0-3 days,Late 15-17,attended
+tax consultation,15+ days,Midday 12-15,attended
+general service,0-3 days,Late 15-17,attended
+business license,8-14 days,Early 08-09,cancelled
+general service,0-3 days,Late 15-17,attended
+tax consultation,8-14 days,Morning 09-12,attended
+id renewal,15+ days,Morning 09-12,attended
+legal aid,15+ days,Morning 09-12,no_show
+tax consultation,8-14 days,Morning 09-12,attended
+id renewal,0-3 days,Midday 12-15,attended
+general service,4-7 days,Midday 12-15,attended
+business license,4-7 days,Midday 12-15,attended
+vaccination,15+ days,Morning 09-12,attended
+general service,0-3 days,Midday 12-15,attended
+tax consultation,0-3 days,Midday 12-15,no_show
+id renewal,15+ days,Midday 12-15,attended
+tax consultation,4-7 days,Midday 12-15,attended
+business license,15+ days,Morning 09-12,attended
+general service,0-3 days,Late 15-17,rescheduled
+id renewal,8-14 days,Midday 12-15,attended
+general service,4-7 days,Morning 09-12,cancelled
+general service,0-3 days,Morning 09-12,attended
+vaccination,4-7 days,Late 15-17,attended
+tax consultation,15+ days,Late 15-17,attended
+id renewal,4-7 days,Early 08-09,rescheduled
+id renewal,0-3 days,Late 15-17,cancelled
+id renewal,4-7 days,Late 15-17,attended
+tax consultation,0-3 days,Morning 09-12,no_show
+general service,0-3 days,Early 08-09,attended
+id renewal,8-14 days,Late 15-17,no_show
+general service,0-3 days,Early 08-09,no_show
+tax consultation,8-14 days,Late 15-17,no_show
+general service,4-7 days,Late 15-17,no_show
+id renewal,4-7 days,Midday 12-15,attended
+vaccination,4-7 days,Midday 12-15,attended
+business license,8-14 days,Morning 09-12,attended
+business license,8-14 days,Midday 12-15,attended
+tax consultation,0-3 days,Morning 09-12,attended
+unknown,8-14 days,Midday 12-15,attended
+id renewal,4-7 days,Midday 12-15,attended
+general service,15+ days,Late 15-17,attended
+business license,0-3 days,Early 08-09,no_show
+id renewal,15+ days,Morning 09-12,attended
+general service,4-7 days,Morning 09-12,attended
+tax consultation,4-7 days,Midday 12-15,attended
+general service,4-7 days,Morning 09-12,attended
+legal aid,15+ days,Morning 09-12,attended
+id renewal,0-3 days,Morning 09-12,attended
+tax consultation,15+ days,Morning 09-12,attended
+business license,15+ days,Midday 12-15,attended
+tax consultation,0-3 days,Midday 12-15,rescheduled
+general service,0-3 days,Midday 12-15,attended
+general service,4-7 days,Early 08-09,attended
+vaccination,8-14 days,Late 15-17,no_show
+legal aid,0-3 days,Midday 12-15,no_show
+id renewal,4-7 days,Early 08-09,attended
+general service,15+ days,Early 08-09,no_show
+general service,8-14 days,Morning 09-12,attended
+vaccination,4-7 days,Morning 09-12,no_show
+general service,15+ days,Midday 12-15,no_show
+vaccination,0-3 days,Morning 09-12,attended
+general service,15+ days,Morning 09-12,attended
+id renewal,0-3 days,Midday 12-15,attended
+vaccination,8-14 days,Morning 09-12,attended
+tax consultation,15+ days,Late 15-17,no_show
+vaccination,0-3 days,Morning 09-12,attended
+general service,4-7 days,Early 08-09,attended
+general service,8-14 days,Morning 09-12,cancelled
+vaccination,8-14 days,Morning 09-12,attended
+general service,4-7 days,Midday 12-15,cancelled
+general service,8-14 days,Morning 09-12,attended
+vaccination,4-7 days,Morning 09-12,cancelled
+general service,15+ days,Midday 12-15,cancelled
+id renewal,4-7 days,Early 08-09,attended
+general service,4-7 days,Morning 09-12,attended
+general service,0-3 days,Midday 12-15,rescheduled
+vaccination,0-3 days,Midday 12-15,attended
+id renewal,4-7 days,Late 15-17,attended
+general service,15+ days,Midday 12-15,rescheduled
+vaccination,15+ days,Late 15-17,attended
+id renewal,4-7 days,,attended
+id renewal,15+ days,Midday 12-15,attended
+tax consultation,4-7 days,Midday 12-15,no_show
+vaccination,0-3 days,Morning 09-12,attended
+general service,8-14 days,Midday 12-15,no_show
+vaccination,0-3 days,Midday 12-15,attended
+vaccination,0-3 days,Morning 09-12,attended
+tax consultation,8-14 days,Morning 09-12,attended
+general service,0-3 days,Morning 09-12,attended
+general service,8-14 days,Midday 12-15,cancelled
+vaccination,0-3 days,Late 15-17,no_show
+id renewal,8-14 days,Early 08-09,attended
+tax consultation,15+ days,Morning 09-12,attended
+tax consultation,0-3 days,Morning 09-12,attended
+id renewal,4-7 days,Midday 12-15,attended
+id renewal,15+ days,Late 15-17,attended
+general service,4-7 days,Late 15-17,attended
+business license,8-14 days,Late 15-17,attended
+tax consultation,15+ days,,attended
+general service,0-3 days,Morning 09-12,cancelled
+id renewal,0-3 days,Morning 09-12,attended
+tax consultation,4-7 days,Morning 09-12,attended
+general service,15+ days,Midday 12-15,attended
+id renewal,4-7 days,Late 15-17,cancelled
+general service,8-14 days,Early 08-09,attended
+general service,8-14 days,,attended
+general service,15+ days,Midday 12-15,attended
+general service,0-3 days,Morning 09-12,attended
+business license,8-14 days,Midday 12-15,attended
+business license,8-14 days,Morning 09-12,attended
+general service,0-3 days,Morning 09-12,attended
+id renewal,8-14 days,Late 15-17,cancelled
+general service,4-7 days,Morning 09-12,attended
+id renewal,0-3 days,Morning 09-12,attended
+general service,8-14 days,Morning 09-12,attended
+general service,4-7 days,Early 08-09,attended
+tax consultation,15+ days,Late 15-17,attended
+id renewal,4-7 days,Early 08-09,attended
+general service,0-3 days,Late 15-17,cancelled
+general service,15+ days,Morning 09-12,no_show
+general service,4-7 days,Late 15-17,attended
+business license,0-3 days,Midday 12-15,attended
+general service,0-3 days,Morning 09-12,attended
+id renewal,8-14 days,Morning 09-12,attended
+general service,15+ days,Morning 09-12,no_show
+general service,0-3 days,Midday 12-15,attended
+general service,4-7 days,Midday 12-15,attended
+general service,0-3 days,Early 08-09,attended
+id renewal,0-3 days,Morning 09-12,attended
+tax consultation,15+ days,Morning 09-12,attended
+general service,4-7 days,Midday 12-15,attended
+tax consultation,0-3 days,Morning 09-12,attended
+general service,0-3 days,Midday 12-15,attended
+general service,8-14 days,Early 08-09,no_show
+id renewal,0-3 days,Midday 12-15,cancelled
+general service,0-3 days,Midday 12-15,attended
+id renewal,4-7 days,Early 08-09,attended
+id renewal,8-14 days,Late 15-17,attended
+general service,4-7 days,Midday 12-15,attended
+general service,15+ days,Morning 09-12,attended
+general service,4-7 days,Midday 12-15,attended
+vaccination,8-14 days,Late 15-17,cancelled
+general service,0-3 days,Morning 09-12,attended
+id renewal,0-3 days,Early 08-09,attended
+general service,0-3 days,Morning 09-12,attended
+general service,8-14 days,Early 08-09,no_show
+general service,0-3 days,Midday 12-15,attended
+general service,0-3 days,Morning 09-12,attended
+general service,8-14 days,Late 15-17,attended
+general service,8-14 days,Late 15-17,attended
+tax consultation,15+ days,Midday 12-15,attended
+tax consultation,0-3 days,Late 15-17,no_show
+vaccination,8-14 days,Midday 12-15,attended
+id renewal,0-3 days,Early 08-09,attended
+vaccination,0-3 days,Late 15-17,attended
+id renewal,4-7 days,Morning 09-12,no_show
+general service,0-3 days,Midday 12-15,rescheduled
+tax consultation,8-14 days,Late 15-17,attended
+general service,8-14 days,Late 15-17,attended
+business license,0-3 days,Late 15-17,attended
+tax consultation,15+ days,Morning 09-12,no_show
+general service,0-3 days,Midday 12-15,attended
+general service,0-3 days,Midday 12-15,attended
+general service,8-14 days,Morning 09-12,cancelled
+business license,0-3 days,Late 15-17,attended
+general service,4-7 days,Midday 12-15,no_show
+general service,15+ days,Morning 09-12,attended
+general service,4-7 days,Midday 12-15,attended
+id renewal,0-3 days,Midday 12-15,attended
+general service,0-3 days,Morning 09-12,attended
+general service,0-3 days,Morning 09-12,attended
+general service,0-3 days,Early 08-09,attended
+tax consultation,15+ days,Midday 12-15,attended
+business license,8-14 days,Midday 12-15,attended
+general service,15+ days,Early 08-09,attended
+tax consultation,0-3 days,Midday 12-15,cancelled
+general service,4-7 days,Morning 09-12,attended
+general service,0-3 days,Late 15-17,attended
+id renewal,4-7 days,Midday 12-15,attended
+business license,4-7 days,Morning 09-12,attended
+general service,4-7 days,Late 15-17,no_show
+general service,0-3 days,Late 15-17,attended
+general service,0-3 days,Early 08-09,cancelled
+id renewal,8-14 days,Midday 12-15,attended
+id renewal,0-3 days,Morning 09-12,attended
+general service,0-3 days,Midday 12-15,attended
+general service,0-3 days,Midday 12-15,cancelled
+vaccination,0-3 days,Morning 09-12,attended
+vaccination,8-14 days,Midday 12-15,no_show
+business license,4-7 days,Early 08-09,attended
+business license,4-7 days,Midday 12-15,attended
+general service,8-14 days,Morning 09-12,attended
+legal aid,8-14 days,Midday 12-15,attended
+id renewal,8-14 days,Early 08-09,attended
+tax consultation,0-3 days,Midday 12-15,attended
+id renewal,0-3 days,,attended
+id renewal,15+ days,Morning 09-12,attended
+general service,8-14 days,Morning 09-12,attended
+general service,15+ days,Late 15-17,attended
+general service,15+ days,Morning 09-12,attended
+id renewal,4-7 days,Midday 12-15,cancelled
+id renewal,8-14 days,Midday 12-15,attended
+tax consultation,0-3 days,Midday 12-15,attended
+general service,4-7 days,Midday 12-15,attended
+id renewal,8-14 days,Morning 09-12,no_show
+general service,0-3 days,Late 15-17,attended
+id renewal,0-3 days,Early 08-09,attended
+business license,0-3 days,Late 15-17,attended
+general service,0-3 days,Midday 12-15,attended
+business license,8-14 days,Morning 09-12,attended
+vaccination,4-7 days,Morning 09-12,attended
+tax consultation,0-3 days,Morning 09-12,attended
+general service,15+ days,Morning 09-12,attended
+id renewal,4-7 days,Midday 12-15,attended
+tax consultation,0-3 days,Morning 09-12,attended
+tax consultation,0-3 days,Early 08-09,attended
+general service,15+ days,Morning 09-12,attended
+vaccination,4-7 days,,attended
+vaccination,4-7 days,,no_show
+business license,0-3 days,Midday 12-15,attended
+general service,4-7 days,,attended
+general service,0-3 days,Morning 09-12,attended
+tax consultation,15+ days,Midday 12-15,cancelled
+id renewal,0-3 days,Morning 09-12,cancelled
+tax consultation,4-7 days,Midday 12-15,attended
+id renewal,8-14 days,Late 15-17,attended
+general service,8-14 days,Midday 12-15,rescheduled
+id renewal,0-3 days,Midday 12-15,attended
+id renewal,15+ days,Midday 12-15,attended
+tax consultation,4-7 days,Midday 12-15,cancelled
+id renewal,0-3 days,Morning 09-12,cancelled
+general service,15+ days,Morning 09-12,attended
+id renewal,8-14 days,Morning 09-12,attended
+general service,15+ days,Morning 09-12,no_show
+vaccination,4-7 days,Midday 12-15,no_show
+legal aid,4-7 days,Early 08-09,attended
+general service,4-7 days,Midday 12-15,attended
+id renewal,0-3 days,Morning 09-12,attended
+business license,8-14 days,Midday 12-15,attended
+id renewal,0-3 days,Midday 12-15,attended
+general service,15+ days,Morning 09-12,attended
+business license,4-7 days,Morning 09-12,attended
+general service,8-14 days,Early 08-09,no_show
+tax consultation,15+ days,Morning 09-12,attended
+general service,0-3 days,Early 08-09,attended
+tax consultation,0-3 days,Morning 09-12,no_show
+general service,0-3 days,Midday 12-15,attended
+general service,8-14 days,Late 15-17,attended
+tax consultation,0-3 days,Morning 09-12,attended
+legal aid,8-14 days,Morning 09-12,attended
+tax consultation,4-7 days,Morning 09-12,rescheduled
+business license,0-3 days,Morning 09-12,attended
+legal aid,4-7 days,Midday 12-15,no_show
+tax consultation,4-7 days,Morning 09-12,attended
+general service,0-3 days,Midday 12-15,attended
+general service,4-7 days,Early 08-09,attended
+vaccination,0-3 days,Early 08-09,attended
+general service,0-3 days,Midday 12-15,attended
+vaccination,8-14 days,Late 15-17,no_show
+general service,8-14 days,Morning 09-12,attended
+tax consultation,4-7 days,Morning 09-12,no_show
+legal aid,0-3 days,Late 15-17,cancelled
+general service,0-3 days,Early 08-09,attended
+general service,15+ days,Early 08-09,attended
+vaccination,8-14 days,Early 08-09,attended
+general service,15+ days,Morning 09-12,no_show
+id renewal,4-7 days,Early 08-09,no_show
+id renewal,8-14 days,Late 15-17,cancelled
+vaccination,0-3 days,Midday 12-15,attended
+legal aid,15+ days,Late 15-17,no_show
+legal aid,8-14 days,Morning 09-12,attended
+general service,8-14 days,Midday 12-15,attended
+business license,8-14 days,Late 15-17,no_show
+general service,8-14 days,Midday 12-15,attended
+id renewal,0-3 days,Midday 12-15,attended
+general service,8-14 days,Morning 09-12,attended
+general service,0-3 days,Midday 12-15,attended
+tax consultation,0-3 days,Midday 12-15,attended
+id renewal,15+ days,Midday 12-15,no_show
+id renewal,0-3 days,Morning 09-12,attended
+tax consultation,4-7 days,Morning 09-12,attended
+id renewal,0-3 days,Early 08-09,attended
+general service,8-14 days,Midday 12-15,attended
+general service,15+ days,Early 08-09,attended
+id renewal,4-7 days,Midday 12-15,attended
+general service,0-3 days,Late 15-17,no_show
+general service,4-7 days,Morning 09-12,attended
+general service,15+ days,Midday 12-15,cancelled
+tax consultation,4-7 days,Midday 12-15,attended
+vaccination,4-7 days,Early 08-09,attended
+vaccination,4-7 days,,attended
+tax consultation,0-3 days,Midday 12-15,attended
+general service,4-7 days,Early 08-09,attended
+business license,15+ days,Midday 12-15,no_show
+general service,0-3 days,Midday 12-15,attended
+general service,8-14 days,Midday 12-15,attended
+vaccination,0-3 days,Midday 12-15,attended
+tax consultation,8-14 days,Morning 09-12,rescheduled
+general service,4-7 days,Midday 12-15,attended
+vaccination,4-7 days,Midday 12-15,attended
+vaccination,4-7 days,Midday 12-15,attended
+id renewal,0-3 days,Morning 09-12,attended
+vaccination,8-14 days,Morning 09-12,no_show
+vaccination,0-3 days,Morning 09-12,no_show
+id renewal,8-14 days,Midday 12-15,no_show
+id renewal,15+ days,Early 08-09,no_show
+id renewal,4-7 days,Midday 12-15,attended
+id renewal,4-7 days,Midday 12-15,no_show
+tax consultation,8-14 days,Morning 09-12,attended
+tax consultation,0-3 days,Early 08-09,attended
+tax consultation,0-3 days,Morning 09-12,rescheduled
+general service,0-3 days,Late 15-17,attended
+tax consultation,4-7 days,Morning 09-12,attended
+general service,4-7 days,Early 08-09,attended
+legal aid,4-7 days,Midday 12-15,attended
+general service,8-14 days,Morning 09-12,attended
+id renewal,4-7 days,Midday 12-15,attended
+vaccination,8-14 days,Late 15-17,attended
+id renewal,8-14 days,Early 08-09,attended
+vaccination,0-3 days,Midday 12-15,no_show
+general service,0-3 days,,attended
+id renewal,4-7 days,Late 15-17,attended
+general service,0-3 days,Midday 12-15,attended
+general service,8-14 days,Late 15-17,cancelled
+tax consultation,8-14 days,Midday 12-15,no_show
+id renewal,4-7 days,Morning 09-12,attended
+id renewal,0-3 days,Midday 12-15,no_show
+general service,8-14 days,Early 08-09,attended
+general service,15+ days,Early 08-09,attended
+general service,8-14 days,Early 08-09,attended
+id renewal,0-3 days,Midday 12-15,attended
+id renewal,15+ days,Midday 12-15,no_show
+vaccination,15+ days,Morning 09-12,attended
+id renewal,15+ days,Morning 09-12,attended
+general service,0-3 days,Morning 09-12,attended
+vaccination,8-14 days,Midday 12-15,attended
+tax consultation,0-3 days,Midday 12-15,attended
+general service,8-14 days,Morning 09-12,attended
+general service,4-7 days,Late 15-17,attended
+general service,0-3 days,Late 15-17,attended
+id renewal,0-3 days,Midday 12-15,cancelled
+tax consultation,15+ days,Morning 09-12,cancelled
+vaccination,0-3 days,Morning 09-12,attended
+general service,8-14 days,Early 08-09,no_show
+legal aid,0-3 days,Late 15-17,attended
+general service,4-7 days,Morning 09-12,attended
+tax consultation,4-7 days,Morning 09-12,attended
+general service,15+ days,Midday 12-15,attended
+id renewal,0-3 days,Midday 12-15,attended
+general service,8-14 days,Morning 09-12,attended
+vaccination,8-14 days,Midday 12-15,attended
+general service,0-3 days,Early 08-09,cancelled
+general service,4-7 days,Late 15-17,cancelled
+tax consultation,4-7 days,Midday 12-15,no_show
+tax consultation,4-7 days,Morning 09-12,attended
+id renewal,8-14 days,Early 08-09,attended
+general service,4-7 days,Morning 09-12,attended
+general service,4-7 days,Morning 09-12,attended
+general service,15+ days,Morning 09-12,attended
+general service,4-7 days,Late 15-17,no_show
+general service,4-7 days,Midday 12-15,attended
+tax consultation,8-14 days,Midday 12-15,attended
+vaccination,8-14 days,Early 08-09,no_show
+vaccination,0-3 days,Midday 12-15,attended
+general service,0-3 days,Early 08-09,attended
+tax consultation,0-3 days,Early 08-09,attended
+id renewal,0-3 days,Late 15-17,rescheduled
+id renewal,4-7 days,Morning 09-12,rescheduled
+general service,0-3 days,Midday 12-15,attended
+id renewal,8-14 days,Midday 12-15,attended
+general service,8-14 days,Midday 12-15,attended
+id renewal,0-3 days,Morning 09-12,attended
+tax consultation,15+ days,Morning 09-12,attended
+tax consultation,4-7 days,Morning 09-12,attended
+general service,0-3 days,,attended
+general service,0-3 days,Morning 09-12,attended
+id renewal,0-3 days,Morning 09-12,attended
+general service,0-3 days,Morning 09-12,attended
+id renewal,0-3 days,Midday 12-15,attended
+id renewal,8-14 days,Early 08-09,attended
+general service,4-7 days,Morning 09-12,attended
+id renewal,0-3 days,Midday 12-15,attended
+general service,0-3 days,Morning 09-12,cancelled
+vaccination,4-7 days,Morning 09-12,attended
+id renewal,0-3 days,Midday 12-15,attended
+vaccination,4-7 days,Morning 09-12,attended
+general service,8-14 days,Late 15-17,attended
+general service,0-3 days,Morning 09-12,attended
+vaccination,0-3 days,Morning 09-12,cancelled
+id renewal,4-7 days,Morning 09-12,attended
+vaccination,8-14 days,Midday 12-15,rescheduled
+business license,4-7 days,Midday 12-15,attended
+general service,0-3 days,Late 15-17,attended
+id renewal,4-7 days,Morning 09-12,attended
+vaccination,0-3 days,Midday 12-15,attended
+business license,4-7 days,Late 15-17,no_show
+business license,0-3 days,Morning 09-12,cancelled
+general service,15+ days,Early 08-09,attended
+tax consultation,8-14 days,Midday 12-15,attended
+general service,15+ days,Morning 09-12,no_show
+general service,8-14 days,Morning 09-12,attended
+general service,0-3 days,Early 08-09,attended
+business license,15+ days,Early 08-09,attended
+id renewal,0-3 days,Late 15-17,attended
+general service,4-7 days,Early 08-09,attended
+tax consultation,8-14 days,Midday 12-15,rescheduled
+id renewal,0-3 days,Morning 09-12,attended
+id renewal,0-3 days,Late 15-17,attended
+general service,0-3 days,Late 15-17,attended
+vaccination,8-14 days,Midday 12-15,attended
+tax consultation,0-3 days,Late 15-17,attended
+general service,0-3 days,Morning 09-12,attended
+vaccination,8-14 days,Morning 09-12,attended
+general service,4-7 days,Late 15-17,attended
+general service,0-3 days,Morning 09-12,attended
+general service,8-14 days,Midday 12-15,attended
+legal aid,4-7 days,Midday 12-15,attended
+id renewal,0-3 days,Morning 09-12,attended
+id renewal,4-7 days,Morning 09-12,no_show
+general service,4-7 days,Morning 09-12,attended
+general service,8-14 days,Late 15-17,no_show
+id renewal,0-3 days,Morning 09-12,attended
+id renewal,8-14 days,Midday 12-15,attended
+general service,0-3 days,Late 15-17,attended
+vaccination,8-14 days,Morning 09-12,attended
+general service,8-14 days,Midday 12-15,attended
+business license,8-14 days,Early 08-09,attended
+general service,0-3 days,Midday 12-15,attended
+general service,8-14 days,Midday 12-15,attended
+tax consultation,0-3 days,Midday 12-15,attended
+id renewal,0-3 days,Midday 12-15,attended
+tax consultation,0-3 days,Morning 09-12,no_show
+legal aid,4-7 days,Late 15-17,cancelled
+id renewal,4-7 days,Midday 12-15,attended
+id renewal,4-7 days,Late 15-17,attended
+unknown,0-3 days,Early 08-09,rescheduled
+general service,0-3 days,Midday 12-15,attended
+general service,0-3 days,Midday 12-15,attended
+id renewal,4-7 days,Midday 12-15,attended
+vaccination,0-3 days,Late 15-17,attended
+general service,15+ days,Midday 12-15,no_show
+general service,4-7 days,Morning 09-12,cancelled
+general service,8-14 days,Late 15-17,attended
+general service,15+ days,Morning 09-12,no_show
+general service,8-14 days,Late 15-17,cancelled
+tax consultation,15+ days,Early 08-09,attended
+business license,8-14 days,Morning 09-12,attended
+tax consultation,0-3 days,Early 08-09,attended
+legal aid,8-14 days,Morning 09-12,no_show
+general service,0-3 days,Late 15-17,attended
+vaccination,8-14 days,Morning 09-12,cancelled
+general service,4-7 days,Morning 09-12,attended
+general service,8-14 days,Late 15-17,no_show
+vaccination,0-3 days,Late 15-17,attended
+general service,4-7 days,Midday 12-15,attended
+tax consultation,0-3 days,Midday 12-15,attended
+id renewal,4-7 days,Midday 12-15,attended
+general service,0-3 days,Midday 12-15,attended
+tax consultation,15+ days,Late 15-17,attended
+general service,8-14 days,Midday 12-15,attended
+general service,15+ days,Late 15-17,cancelled
+id renewal,4-7 days,Midday 12-15,attended
+business license,0-3 days,Morning 09-12,cancelled
+general service,15+ days,Midday 12-15,no_show
+business license,4-7 days,Morning 09-12,cancelled
+general service,4-7 days,Morning 09-12,attended
+general service,15+ days,Midday 12-15,attended
+id renewal,15+ days,Midday 12-15,cancelled
+vaccination,8-14 days,Midday 12-15,attended
+vaccination,4-7 days,Morning 09-12,cancelled
+tax consultation,4-7 days,Midday 12-15,cancelled
+id renewal,15+ days,Early 08-09,attended
+id renewal,4-7 days,Morning 09-12,rescheduled
+general service,0-3 days,Midday 12-15,attended
+general service,15+ days,Late 15-17,attended
+general service,15+ days,Midday 12-15,attended
+id renewal,15+ days,Late 15-17,no_show
+business license,0-3 days,Midday 12-15,attended
+general service,4-7 days,Midday 12-15,attended
+id renewal,4-7 days,Midday 12-15,attended
+id renewal,15+ days,Morning 09-12,attended
+id renewal,0-3 days,Morning 09-12,attended
+general service,15+ days,Midday 12-15,cancelled
+general service,8-14 days,Morning 09-12,attended
+vaccination,15+ days,Late 15-17,attended
+general service,4-7 days,Morning 09-12,attended
+tax consultation,8-14 days,,attended
+id renewal,0-3 days,Early 08-09,attended
+general service,0-3 days,Midday 12-15,attended
+general service,8-14 days,Midday 12-15,attended
+general service,4-7 days,Early 08-09,attended
+general service,0-3 days,Midday 12-15,attended
+tax consultation,15+ days,Morning 09-12,attended
+id renewal,8-14 days,Morning 09-12,no_show
+vaccination,0-3 days,Morning 09-12,attended
+id renewal,0-3 days,Morning 09-12,attended
+general service,4-7 days,Midday 12-15,attended
+vaccination,8-14 days,Midday 12-15,attended
+vaccination,8-14 days,Midday 12-15,attended
+general service,15+ days,Morning 09-12,attended
+general service,4-7 days,Midday 12-15,attended
+id renewal,4-7 days,Morning 09-12,attended
+general service,15+ days,Early 08-09,cancelled
+general service,0-3 days,Morning 09-12,attended
+tax consultation,15+ days,Morning 09-12,no_show
+id renewal,0-3 days,Late 15-17,attended
+id renewal,4-7 days,Late 15-17,attended
+general service,0-3 days,Midday 12-15,attended
+general service,15+ days,Late 15-17,attended
+general service,15+ days,Midday 12-15,no_show
+vaccination,0-3 days,Midday 12-15,attended
+tax consultation,8-14 days,Early 08-09,cancelled
+general service,4-7 days,Morning 09-12,no_show
+general service,0-3 days,Morning 09-12,attended
+business license,15+ days,Midday 12-15,attended
+general service,0-3 days,Midday 12-15,attended
+id renewal,0-3 days,Midday 12-15,attended
+vaccination,8-14 days,Morning 09-12,no_show
+general service,15+ days,Morning 09-12,attended
+business license,8-14 days,Early 08-09,attended
+general service,15+ days,Morning 09-12,attended
+id renewal,4-7 days,Morning 09-12,attended
+general service,8-14 days,Morning 09-12,cancelled
+general service,15+ days,Early 08-09,attended
+business license,0-3 days,Morning 09-12,attended
+tax consultation,15+ days,Morning 09-12,attended
+general service,4-7 days,Late 15-17,attended
+tax consultation,8-14 days,Early 08-09,rescheduled
+id renewal,8-14 days,Midday 12-15,attended
+id renewal,0-3 days,Midday 12-15,cancelled
+general service,0-3 days,Midday 12-15,attended
+vaccination,0-3 days,Morning 09-12,attended
+general service,4-7 days,Early 08-09,attended
+general service,15+ days,Midday 12-15,attended
+tax consultation,0-3 days,Morning 09-12,attended
+unknown,15+ days,Morning 09-12,attended
+business license,8-14 days,Morning 09-12,attended
+id renewal,0-3 days,Midday 12-15,attended
+id renewal,4-7 days,Morning 09-12,no_show
+vaccination,0-3 days,Morning 09-12,no_show
+vaccination,8-14 days,Late 15-17,attended
+general service,4-7 days,Midday 12-15,attended
+general service,4-7 days,Midday 12-15,attended
+general service,8-14 days,Midday 12-15,attended
+id renewal,0-3 days,Midday 12-15,attended
+id renewal,4-7 days,Morning 09-12,attended
+general service,8-14 days,Late 15-17,attended
+general service,0-3 days,Morning 09-12,attended
+id renewal,8-14 days,Morning 09-12,attended
+general service,8-14 days,Late 15-17,no_show
+id renewal,4-7 days,Early 08-09,attended
+general service,8-14 days,Morning 09-12,attended
+general service,4-7 days,Morning 09-12,attended
+vaccination,15+ days,Morning 09-12,attended
+id renewal,4-7 days,Early 08-09,attended
+id renewal,8-14 days,Morning 09-12,attended
+id renewal,4-7 days,Midday 12-15,attended
+tax consultation,8-14 days,,attended
+id renewal,8-14 days,Early 08-09,cancelled
+vaccination,4-7 days,Morning 09-12,attended
+id renewal,4-7 days,Late 15-17,attended
+id renewal,4-7 days,Morning 09-12,attended
+legal aid,8-14 days,Early 08-09,attended
+tax consultation,15+ days,Midday 12-15,attended
+id renewal,8-14 days,Late 15-17,attended
+general service,4-7 days,Midday 12-15,no_show
+vaccination,0-3 days,Early 08-09,attended
+id renewal,4-7 days,Morning 09-12,attended
+general service,8-14 days,Morning 09-12,rescheduled
+general service,15+ days,Late 15-17,attended
+id renewal,15+ days,,attended
+tax consultation,4-7 days,Morning 09-12,attended
+id renewal,8-14 days,Midday 12-15,attended
+legal aid,4-7 days,Morning 09-12,attended
+vaccination,15+ days,Early 08-09,no_show
+id renewal,0-3 days,Late 15-17,attended
+business license,0-3 days,Morning 09-12,cancelled
+id renewal,8-14 days,Midday 12-15,attended
+general service,0-3 days,Morning 09-12,cancelled
+general service,0-3 days,Midday 12-15,attended
+id renewal,4-7 days,Morning 09-12,attended
+tax consultation,4-7 days,Early 08-09,attended
+business license,0-3 days,Morning 09-12,attended
+general service,0-3 days,Early 08-09,cancelled
+general service,8-14 days,Late 15-17,attended
+general service,15+ days,Midday 12-15,attended
+general service,15+ days,Midday 12-15,attended
+id renewal,0-3 days,Morning 09-12,cancelled
+id renewal,4-7 days,Morning 09-12,cancelled
+id renewal,15+ days,Morning 09-12,no_show
+vaccination,0-3 days,Midday 12-15,attended
+tax consultation,0-3 days,Morning 09-12,attended
+id renewal,15+ days,Late 15-17,attended
+general service,4-7 days,Early 08-09,rescheduled
+tax consultation,0-3 days,Morning 09-12,cancelled
+id renewal,8-14 days,Midday 12-15,attended
+id renewal,8-14 days,Late 15-17,no_show
+tax consultation,15+ days,Morning 09-12,rescheduled
+tax consultation,4-7 days,Morning 09-12,attended
+general service,0-3 days,Morning 09-12,attended
+id renewal,8-14 days,Midday 12-15,attended
+id renewal,0-3 days,Early 08-09,cancelled
+vaccination,4-7 days,Late 15-17,attended
+id renewal,0-3 days,Morning 09-12,attended
+general service,0-3 days,Late 15-17,attended
+general service,4-7 days,Late 15-17,rescheduled
+general service,8-14 days,Midday 12-15,no_show
+tax consultation,15+ days,Midday 12-15,no_show
+general service,15+ days,Morning 09-12,attended
+id renewal,15+ days,Late 15-17,attended
+id renewal,15+ days,Midday 12-15,rescheduled
+general service,4-7 days,Morning 09-12,attended
+tax consultation,15+ days,Midday 12-15,no_show
+vaccination,4-7 days,Morning 09-12,attended
+general service,4-7 days,Midday 12-15,attended
+id renewal,15+ days,Morning 09-12,attended
+id renewal,15+ days,Midday 12-15,attended
+general service,4-7 days,Late 15-17,attended
+general service,8-14 days,Midday 12-15,no_show
+id renewal,0-3 days,Midday 12-15,attended
+id renewal,15+ days,Late 15-17,no_show
+legal aid,0-3 days,Early 08-09,cancelled
+business license,15+ days,Early 08-09,attended
+id renewal,4-7 days,Midday 12-15,attended
+tax consultation,15+ days,Early 08-09,cancelled
+tax consultation,15+ days,Morning 09-12,attended
+general service,0-3 days,Late 15-17,cancelled
+id renewal,4-7 days,Midday 12-15,attended
+id renewal,0-3 days,Late 15-17,attended
+general service,4-7 days,Midday 12-15,attended
+general service,0-3 days,Morning 09-12,attended
+tax consultation,15+ days,Midday 12-15,no_show
+business license,4-7 days,Midday 12-15,attended
+general service,8-14 days,Midday 12-15,attended
+vaccination,15+ days,Midday 12-15,attended
+id renewal,15+ days,Late 15-17,rescheduled
+legal aid,0-3 days,Morning 09-12,attended
+general service,4-7 days,Morning 09-12,attended
+general service,0-3 days,Midday 12-15,attended
+general service,0-3 days,Morning 09-12,attended
+general service,0-3 days,Midday 12-15,attended
+general service,8-14 days,Morning 09-12,attended
+vaccination,15+ days,Midday 12-15,no_show
+general service,4-7 days,Midday 12-15,attended
+general service,0-3 days,Morning 09-12,attended
+vaccination,4-7 days,Midday 12-15,attended
+id renewal,0-3 days,Early 08-09,attended
+tax consultation,8-14 days,Midday 12-15,attended
+general service,4-7 days,Late 15-17,attended
+tax consultation,0-3 days,Morning 09-12,attended
+general service,8-14 days,Early 08-09,rescheduled
+vaccination,0-3 days,Morning 09-12,attended
+vaccination,15+ days,Morning 09-12,attended
+id renewal,0-3 days,Late 15-17,attended
+general service,4-7 days,Morning 09-12,attended
+general service,15+ days,Midday 12-15,no_show
+general service,0-3 days,Midday 12-15,cancelled
+business license,15+ days,Morning 09-12,attended
+id renewal,15+ days,Midday 12-15,attended
+general service,15+ days,Morning 09-12,attended
+general service,0-3 days,Morning 09-12,attended
+general service,4-7 days,Midday 12-15,attended
+vaccination,15+ days,Midday 12-15,cancelled
+general service,0-3 days,Late 15-17,cancelled
+general service,15+ days,Morning 09-12,attended
+id renewal,0-3 days,Late 15-17,attended
+business license,0-3 days,Midday 12-15,attended
+general service,15+ days,Morning 09-12,attended
+general service,8-14 days,Midday 12-15,attended
+general service,8-14 days,Morning 09-12,attended
+general service,8-14 days,Morning 09-12,attended
+tax consultation,0-3 days,Midday 12-15,attended
+tax consultation,8-14 days,Early 08-09,attended
+vaccination,4-7 days,Midday 12-15,attended
+id renewal,15+ days,Late 15-17,no_show
+general service,4-7 days,Early 08-09,attended
+general service,4-7 days,Early 08-09,no_show
+general service,15+ days,Late 15-17,attended
+tax consultation,4-7 days,Late 15-17,attended
+tax consultation,15+ days,Midday 12-15,attended
+tax consultation,4-7 days,Morning 09-12,no_show
+tax consultation,15+ days,Midday 12-15,no_show
+id renewal,0-3 days,Late 15-17,attended
+general service,0-3 days,Late 15-17,no_show
+tax consultation,4-7 days,Midday 12-15,attended
+vaccination,15+ days,Midday 12-15,no_show
+vaccination,8-14 days,Midday 12-15,attended
+tax consultation,4-7 days,Midday 12-15,rescheduled
+id renewal,4-7 days,Midday 12-15,cancelled
+id renewal,15+ days,Late 15-17,attended
+general service,4-7 days,Midday 12-15,rescheduled
+id renewal,0-3 days,Late 15-17,attended
+general service,4-7 days,Morning 09-12,attended
+vaccination,8-14 days,Midday 12-15,attended
+id renewal,0-3 days,Early 08-09,attended
+id renewal,0-3 days,Midday 12-15,attended
+id renewal,0-3 days,Midday 12-15,attended
+general service,15+ days,Morning 09-12,attended
+id renewal,8-14 days,Midday 12-15,attended
+tax consultation,4-7 days,Morning 09-12,attended
+general service,0-3 days,Morning 09-12,attended
+id renewal,0-3 days,Morning 09-12,no_show
+general service,15+ days,Early 08-09,attended
+tax consultation,15+ days,Midday 12-15,no_show
+general service,0-3 days,Morning 09-12,attended
+vaccination,4-7 days,Midday 12-15,no_show
+id renewal,4-7 days,Early 08-09,attended
+general service,4-7 days,Early 08-09,attended
+general service,8-14 days,Late 15-17,cancelled
+general service,0-3 days,Morning 09-12,attended
+id renewal,4-7 days,Midday 12-15,no_show
+legal aid,8-14 days,Morning 09-12,rescheduled
+general service,15+ days,Late 15-17,no_show
+id renewal,0-3 days,Midday 12-15,attended
+id renewal,8-14 days,Morning 09-12,attended
+general service,4-7 days,Midday 12-15,attended
+id renewal,0-3 days,Midday 12-15,cancelled
+general service,8-14 days,Morning 09-12,attended
+id renewal,0-3 days,Midday 12-15,attended
+vaccination,8-14 days,Early 08-09,no_show
+business license,4-7 days,Morning 09-12,attended
+general service,15+ days,Morning 09-12,no_show
+general service,4-7 days,Morning 09-12,attended
+vaccination,15+ days,Midday 12-15,attended
+general service,15+ days,Midday 12-15,attended
+id renewal,8-14 days,Early 08-09,attended
+vaccination,15+ days,Midday 12-15,no_show
+id renewal,8-14 days,Early 08-09,no_show
+business license,4-7 days,Midday 12-15,attended
+vaccination,0-3 days,Midday 12-15,attended
